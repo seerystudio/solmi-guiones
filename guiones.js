@@ -826,97 +826,63 @@ window.GUIONES.tanda = {
  "items": [
   {
    "r": "R46",
-   "tipo": "El duelo",
-   "titulo": "Juicio o acuerdo: dos comerciantes con el mismo problema",
+   "tipo": "Pantalla dividida",
+   "titulo": "Juicio o acuerdo: el mismo problema, dos caminos",
    "meta": "Duración ≈45 s",
    "ej": "Dd_sHWmRJ9b",
-   "ejde": "El duelo · @rodrigobecerra__",
-   "nota": "Estructura: problema (0:00–0:05) → explicación del problema, en paralelo (0:06–0:27) → solución (0:28) → explicación (0:31–0:41) → pedido. Dos sillas iguales en una vereda o adentro de un local, plano fijo y abierto como el ejemplo, carteles en negro y en azul del estudio arriba de cada uno. Cada frase en una toma: se monta al corte, sin aire entre frase y frase. Los dos actores hablan a cámara, no entre ellos. «La minoría» es la palabra de Víctor (1C): no la cambia por «la mayoría se arregla» ni pone porcentajes.",
+   "ejde": "La mecánica del duelo · @rodrigobecerra__",
+   "nota": "Estructura: problema (0:00–0:07) → explicación del problema, en paralelo (0:08–0:30) → solución (0:31) → explicación (0:34–0:43) → pedido. La voz en off se graba en el estudio, frase por frase; el b-roll es de manos y objetos (nadie reconocible), y se monta con la grilla, la viñeta y el grano de los motion del estudio. Cada mitad se ilumina cuando le toca y la otra baja. «La minoría» es la palabra de Víctor (1C): no la cambia por «la mayoría se arregla» ni pone porcentajes.",
    "lineas": [
     [
      "0:00",
-     "X",
-     "Con mi proveedor terminamos en juicio.",
-     "En pantalla: carteles: FUE A JUICIO · SE SENTÓ A ACORDAR",
-     "Fue a juicio"
+     "V",
+     "El mismo problema con un proveedor. Dos comerciantes. Dos caminos.",
+     "En pantalla: pantalla dividida: JUICIO · ACUERDO"
     ],
     [
-     "0:02",
-     "X",
-     "Yo también tuve un problema con el mío. Nos sentamos y lo arreglamos.",
-     "",
-     "Se sentó a acordar"
-    ],
-    [
-     "0:06",
-     "X",
-     "Todavía no sé cuándo termina.",
-     "",
-     "Fue a juicio"
+     "0:04",
+     "V",
+     "Uno fue a juicio. El otro se sentó a acordar.",
+     "En pantalla: izquierda: carpetas apiladas · derecha: una mesa con dos cafés"
     ],
     [
      "0:08",
-     "X",
-     "Yo lo cerré y le sigo comprando.",
-     "",
-     "Se sentó a acordar"
-    ],
-    [
-     "0:11",
-     "X",
-     "Entre abogados y gastos, ya ni sé si me conviene.",
-     "",
-     "Fue a juicio"
+     "V",
+     "El primero todavía no sabe cuándo termina. El segundo lo cerró, y le sigue comprando.",
+     "En pantalla: izquierda: un reloj de pared · derecha: la persiana del local que sube"
     ],
     [
      "0:14",
-     "X",
-     "A mí me salió menos, y no dejé de trabajar ni un día.",
-     "",
-     "Se sentó a acordar"
-    ],
-    [
-     "0:18",
-     "X",
-     "Perdí al mejor proveedor que tenía.",
-     "",
-     "Fue a juicio"
+     "V",
+     "Uno suma abogados y gastos. El otro no dejó de trabajar ni un día.",
+     "En pantalla: izquierda: la pila de carpetas crece · derecha: el mostrador atendiendo"
     ],
     [
      "0:20",
-     "X",
-     "Yo lo sigo teniendo.",
-     "",
-     "Se sentó a acordar"
-    ],
-    [
-     "0:22",
-     "X",
-     "Cada vez que me llaman por la causa, no duermo.",
-     "",
-     "Fue a juicio"
+     "V",
+     "Uno perdió al mejor proveedor que tenía. El otro lo sigue teniendo.",
+     "En pantalla: izquierda: un camión que se va · derecha: un apretón de manos"
     ],
     [
      "0:25",
-     "X",
-     "Yo estoy concentrado en mi negocio.",
-     "",
-     "Se sentó a acordar"
-    ],
-    [
-     "0:28",
      "V",
-     "La diferencia no fue la suerte. Fue sentarse a tiempo.",
-     "En pantalla: Víctor entra a cuadro, de pie entre los dos"
+     "Uno no duerme cada vez que lo llaman por la causa. El otro está concentrado en su negocio.",
+     "En pantalla: izquierda: un celular que suena de noche · derecha: el local abierto"
     ],
     [
      "0:31",
+     "V",
+     "La diferencia no fue la suerte. Fue sentarse a tiempo.",
+     "En pantalla: Víctor a cámara, en el estudio"
+    ],
+    [
+     "0:34",
      "V",
      "En realidad, la minoría de los conflictos de un comercio termina en juicio. Un acuerdo es más rápido, menos costoso, y permite que todos salgan ganando.",
      "De su respuesta del 1c y el 2d"
     ],
     [
-     "0:39",
+     "0:41",
      "V",
      "No siempre se puede. Pero siempre vale la pena intentarlo antes.",
      ""
@@ -924,14 +890,14 @@ window.GUIONES.tanda = {
    ],
    "cierre": "Si tenés un problema con un proveedor, un cliente o un socio y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
    "hooks": [
-    "Con mi proveedor terminamos en juicio. / Yo también tuve un problema con el mío. Nos sentamos y lo arreglamos.",
-    "Los dos tuvimos el mismo problema. Uno fue a juicio y el otro no.",
-    "Mismo problema, dos caminos.",
-    "Yo le mandé una carta documento. / Yo lo llamé y nos juntamos a tomar un café.",
-    "Yo todavía estoy esperando. / Yo ya me olvidé del tema.",
-    "A mí me dijeron: «andá a juicio que ganás». / A mí me dijeron: «primero sentate».",
-    "Yo gané el juicio… creo. / Yo no tuve que ganar nada.",
-    "¿Juicio o acuerdo? Escuchá a los dos y decidí."
+    "El mismo problema con un proveedor. Dos comerciantes. Dos caminos.",
+    "Uno fue a juicio. El otro se sentó a acordar. Mirá cómo terminó cada uno.",
+    "Juicio o acuerdo: el mismo problema, contado de los dos lados.",
+    "Uno todavía está esperando. El otro ya se olvidó del tema.",
+    "Uno le mandó una carta documento. El otro lo llamó y se juntaron a tomar un café.",
+    "A uno le dijeron «andá a juicio que ganás». Al otro, «primero sentate».",
+    "Dos comerciantes, el mismo proveedor que no cumplió. Lo que cambió fue una decisión.",
+    "¿De qué lado estás vos?"
    ],
    "cierres": [
     "Si tenés un problema con un proveedor, un cliente o un socio y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
@@ -1021,7 +987,7 @@ window.GUIONES.tanda = {
    "meta": "Duración ≈50 s",
    "ej": "DgdaAxtH3A8",
    "ejde": "El escéptico · @ferloymx",
-   "nota": "Estructura: problema (0:00–0:08) → explicación del problema (0:09–0:23) → solución (0:27) → explicación (0:34–0:43) → pedido. Vereda de un comercio de San Pedro, Víctor con saco, de pie; la mano de Emanuel con un micrófono de mano entra por un costado y se mueve hacia el que habla. Subtítulo con la palabra clave de cada objeción resaltada en azul del estudio. Emanuel pregunta con tono de verdad incrédulo, no de libreto. «Absolutamente» es muletilla de Víctor: si le sale «por supuesto que no», queda, pero no la misma semana que el 1C.",
+   "nota": "Estructura: problema (0:00–0:08) → explicación del problema (0:09–0:23) → solución (0:27) → explicación (0:34–0:43) → pedido. En el estudio, Víctor de pie junto al mapa, con saco; la mano de Emanuel con un micrófono de mano entra por un costado y se mueve hacia el que habla (sin calle ni gente: regla del estudio). Subtítulo con la palabra clave de cada objeción resaltada en azul del estudio. Emanuel pregunta con tono de verdad incrédulo, no de libreto. «Absolutamente» es muletilla de Víctor: si le sale «por supuesto que no», queda, pero no la misma semana que el 1C.",
    "lineas": [
     [
      "0:00",
@@ -1181,91 +1147,51 @@ window.GUIONES.tanda = {
   },
   {
    "r": "R50",
-   "tipo": "La escena",
+   "tipo": "El relato",
    "titulo": "«Desde mañana, la empresa la manejás vos»",
    "meta": "Duración ≈50 s",
-   "ej": "DgGRlT9NK1K",
-   "ejde": "La escena · @errantipestrin",
-   "nota": "Estructura: problema (0:00–0:06) → explicación del problema, en preguntas (0:07–0:25) → giro (0:26–0:30) → solución (0:31) → explicación (0:39) → pedido. Una oficina o un local de verdad (no el estudio), el padre detrás del escritorio y el hijo de pie; plano y contraplano. Actores comunes, sin sobreactuar: el hijo pregunta con cariño, no le gana una discusión al padre. Víctor solo al final, en el estudio. La placa de arriba queda toda la escena, como en el ejemplo. ⚠️ Nada de cifras ni de «evitás la sucesión».",
+   "ej": "DbjC1NNFXOZ",
+   "ejde": "El relato · @estudio_lopezzampini",
+   "nota": "Estructura: problema (0:00–0:08) → explicación del problema, como historia (0:09–0:29) → solución (0:30) → explicación (0:38) → pedido. Voz en off grabada en el estudio, tono de alguien que cuenta algo que vio muchas veces, sin dramatizar. El b-roll se filma en un comercio de verdad (con permiso) o en el estudio: manos, objetos, nada de caras. Víctor recién aparece en 0:30. ⚠️ Nada de cifras ni de «evitás la sucesión».",
    "lineas": [
     [
      "0:00",
-     "X",
-     "Hijo, desde mañana la empresa la manejás vos.",
-     "En pantalla: placa: LO QUE HAY QUE PREGUNTAR ANTES DE AGARRAR LA EMPRESA DE TU VIEJO",
-     "El padre"
-    ],
-    [
-     "0:03",
-     "X",
-     "Perfecto. ¿Lo dejamos por escrito?",
-     "",
-     "El hijo"
+     "V",
+     "Un padre le dice a su hijo: «Desde mañana, la empresa la manejás vos».",
+     "En pantalla: placa: LA EMPRESA DE TU VIEJO · b-roll: llaves sobre un escritorio"
     ],
     [
      "0:05",
-     "X",
-     "¿Para qué? Soy tu padre.",
-     "",
-     "El padre"
+     "V",
+     "Se dan la mano. No firman nada. Total, son familia.",
+     "En pantalla: dos manos que se aprietan"
     ],
     [
-     "0:07",
-     "X",
-     "Justamente. Así los dos sabemos lo mismo. ¿Quién decide qué: vos o yo?",
-     "",
-     "El hijo"
+     "0:09",
+     "V",
+     "Al principio anda todo bien. Hasta que hay que decidir algo, y el padre sigue decidiendo.",
+     "En pantalla: una firma en un cheque"
     ],
     [
-     "0:12",
-     "X",
-     "Y… lo vamos viendo.",
-     "",
-     "El padre"
+     "0:16",
+     "V",
+     "Después la hermana, que no trabaja ahí, pregunta qué le toca. Y nadie sabe qué contestar, porque nadie lo escribió.",
+     "En pantalla: una silla vacía en la mesa"
     ],
     [
-     "0:14",
-     "X",
-     "¿Y mi hermana, que no trabaja acá? ¿Qué le toca de la empresa?",
-     "",
-     "El hijo"
+     "0:24",
+     "V",
+     "Y si un día el padre ya no está, la decisión queda en manos de todos, en el peor momento.",
+     "A validar · En pantalla: la persiana del local a medio bajar"
     ],
     [
-     "0:18",
-     "X",
-     "Eso lo hablamos después.",
-     "",
-     "El padre"
-    ],
-    [
-     "0:20",
-     "X",
-     "Después es cuando nos peleamos. Y si un día vos no estás, ¿qué pasa con tu parte?",
-     "A validar",
-     "El hijo"
-    ],
-    [
-     "0:26",
-     "X",
-     "¿Y vos de dónde sacaste todo eso?",
-     "",
-     "El padre"
-    ],
-    [
-     "0:28",
-     "X",
-     "Se lo pregunté al estudio antes de decirte que sí.",
-     "",
-     "El hijo"
-    ],
-    [
-     "0:31",
+     "0:30",
      "V",
      "Pasar la empresa a un hijo no es un apretón de manos. Es dejar escrito quién decide, qué le toca a cada uno y qué pasa después.",
-     "A validar · En pantalla: Víctor a cámara, en la oficina"
+     "A validar · En pantalla: Víctor a cámara, en el estudio"
     ],
     [
-     "0:39",
+     "0:38",
      "V",
      "Siempre hay que mirar a futuro, a largo plazo. Así la empresa sigue funcionando con normalidad.",
      ""
@@ -1273,14 +1199,14 @@ window.GUIONES.tanda = {
    ],
    "cierre": "Si estás por dejarle la empresa a un hijo, o por agarrarla vos, comentá CONSULTA o mandanos un mensaje.",
    "hooks": [
-    "Hijo, desde mañana la empresa la manejás vos.",
-    "Lo que hay que preguntar antes de agarrar la empresa de tu viejo.",
-    "«¿Para qué lo vamos a firmar? Soy tu padre.»",
-    "Tu papá te pasa la empresa de palabra. ¿Qué le preguntás?",
-    "Cuando tu viejo te deja la empresa y vos sabés lo que hay que preguntar.",
+    "Un padre le dice a su hijo: «Desde mañana, la empresa la manejás vos».",
+    "Se dan la mano. No firman nada. Total, son familia.",
+    "Esta historia la vimos muchas veces en empresas familiares.",
+    "Tu viejo te deja la empresa de palabra. Esto es lo que pasa después.",
     "La empresa familiar no se pasa con un apretón de manos.",
-    "¿Y tu hermana, que no trabaja en la empresa? ¿Qué le toca?",
-    "Mi papá me dejó la empresa. Mi hermana todavía no lo sabe."
+    "Todo anda bien hasta que la hermana pregunta qué le toca.",
+    "El día que el padre ya no está, ¿quién decide en la empresa?",
+    "Una empresa, un padre, dos hijos y ningún papel."
    ],
    "cierres": [
     "Si estás por dejarle la empresa a un hijo, o por agarrarla vos, comentá CONSULTA o mandanos un mensaje.",
@@ -1293,70 +1219,76 @@ window.GUIONES.tanda = {
   },
   {
    "r": "R51",
-   "tipo": "La pregunta en la calle",
-   "titulo": "Si heredás un campo con tus hermanos, ¿qué hacen?",
-   "meta": "Duración ≈50 s",
+   "tipo": "La pizarra",
+   "titulo": "Tres hermanos y un campo, en la pizarra",
+   "meta": "Duración ≈45 s",
    "ej": "DeIJgV4CgYP",
    "ejde": "El tema · @abogadas.amisocias",
-   "nota": "Estructura: el problema, en la calle (0:00–0:19) → explicación del problema (0:20–0:30) → solución (0:31) → explicación (0:39) → pedido. Emanuel con micrófono de mano; se pide permiso a cada persona para publicar y se descarta quien no quiera. Hacen falta seis u ocho respuestas para quedarse con las cinco mejores. Víctor después, en el campo o junto al mapa del estudio. ⚠️ Las respuestas de la gente no se corrigen ni se comentan una por una: el punto es que no coinciden. «CASA» es la palabra de patrimonio; si se decide usar `CAMPO` (pendiente desde el 5-11), va acá.",
+   "nota": "Estructura: problema dibujado (0:00–0:15) → explicación del problema (0:16) → solución (0:23) → explicación (0:26–0:41) → pedido. Pizarra blanca grande junto al mapa del estudio, fibrón negro y uno azul (el del estudio) para lo que se resuelve. Plano medio fijo con la pizarra entera; un plano detalle de la mano en cada dibujo. Que dibuje de verdad mientras habla, aunque salga torcido: es lo que lo hace creíble. «CASA» es la palabra de patrimonio; si se decide usar `CAMPO` (pendiente desde el 5-11), va acá.",
    "lineas": [
     [
      "0:00",
-     "E",
-     "Si mañana heredás un campo con tus hermanos, ¿qué hacen?",
-     "En pantalla: PREGUNTAMOS EN SAN PEDRO"
-    ],
-    [
-     "0:03",
-     "B",
-     "Respuestas reales, una por persona, cortadas al toque: «lo vendemos», «lo seguimos trabajando», «lo alquilamos», «yo me quedo con mi parte», «no sé, nunca lo hablamos». Si una sale mejor que la otra, va primero.",
-     "En pantalla: una respuesta por corte"
-    ],
-    [
-     "0:15",
-     "E",
-     "¿Y tus hermanos piensan lo mismo?",
-     ""
-    ],
-    [
-     "0:17",
-     "B",
-     "Dos o tres caras dudando, una risa: «ni idea».",
-     ""
-    ],
-    [
-     "0:20",
      "V",
-     "Ahí está el problema. Los hermanos se quieren. Pero cada uno tiene un proyecto distinto.",
-     "En pantalla: EL PROBLEMA"
+     "Esto es un campo.",
+     "En pantalla: dibuja un rectángulo"
+    ],
+    [
+     "0:02",
+     "V",
+     "Y estos son tres hermanos que lo heredan. Se quieren. Se llevan bien.",
+     "En pantalla: tres círculos abajo"
+    ],
+    [
+     "0:07",
+     "V",
+     "Pero uno lo quiere vender. Otro lo quiere seguir trabajando. Y el otro lo quiere alquilar.",
+     "En pantalla: una flecha desde cada uno: VENDER · TRABAJAR · ALQUILAR"
+    ],
+    [
+     "0:14",
+     "V",
+     "¿Quién tiene razón? Los tres.",
+     ""
+    ],
+    [
+     "0:16",
+     "V",
+     "Ahí está el problema: si nadie lo habló antes, la decisión la tienen que tomar todos juntos, en el peor momento.",
+     "A validar · En pantalla: EL PROBLEMA · dibuja un signo de pregunta sobre el campo"
+    ],
+    [
+     "0:23",
+     "V",
+     "Por eso conviene definirlo antes, con los padres.",
+     "En pantalla: LA SOLUCIÓN · borra las flechas"
     ],
     [
      "0:26",
      "V",
-     "Y si nadie lo habló antes, la decisión la tienen que tomar todos juntos, en el peor momento.",
-     "A validar"
+     "Quién lo trabaja, cómo se reparte lo que deja, y qué pasa si uno quiere salir.",
+     "A validar · En pantalla: una línea de cada hermano al campo"
     ],
     [
-     "0:31",
-     "V",
-     "Por eso conviene definirlo antes, con los padres: quién lo trabaja, cómo se reparte lo que deja, y qué pasa si uno quiere salir.",
-     "A validar · En pantalla: LA SOLUCIÓN"
-    ],
-    [
-     "0:39",
+     "0:33",
      "V",
      "Hay distintas formas de dejarlo escrito. La que sirve depende de cada familia y de cada campo.",
+     ""
+    ],
+    [
+     "0:38",
+     "V",
+     "Los hermanos se quieren. Justamente por eso conviene que no tengan que discutirlo.",
      ""
     ]
    ],
    "cierre": "Si en tu familia hay un campo y nunca lo hablaron, comentá CASA o mandanos un mensaje.",
    "hooks": [
-    "Si mañana heredás un campo con tus hermanos, ¿qué hacen?",
-    "Le preguntamos a gente de San Pedro qué harían con un campo heredado.",
-    "Lo vendemos. Lo trabajamos. Lo alquilamos. Y los tres son hermanos.",
+    "Esto es un campo. Y estos son tres hermanos que lo heredan.",
+    "Tres hermanos, un campo, tres planes distintos.",
+    "Uno lo quiere vender, otro trabajar y otro alquilar. ¿Quién tiene razón?",
+    "Te lo explicamos con un dibujo: tres hermanos y un campo.",
     "¿Tus hermanos quieren lo mismo que vos con el campo de tus viejos?",
-    "Una pregunta, cinco respuestas distintas. Ese es el problema.",
-    "¿Alguna vez hablaste con tus hermanos qué pasa con el campo?"
+    "Los hermanos se quieren. El campo es otro tema."
    ],
    "cierres": [
     "Si en tu familia hay un campo y nunca lo hablaron, comentá CASA o mandanos un mensaje.",
@@ -11028,12 +10960,12 @@ window.GUIONES.tanda = {
 window.GUIONES.jornada = {
   orden: ["R46", "R47", "R49", "R48", "R51", "R50", "R43", "R44", "R45", "R37", "R38", "R39", "R40", "R41", "R42", "R33", "R34", "R35", "R36", "R26", "R9", "R25", "R31", "R23", "R28", "R30", "R29", "R24", "R27", "R22"],
   porque: {
-    R46: "Nuevo (7-12). El duelo (@rodrigobecerra__, 16.583 ♥): dos comerciantes con el mismo problema, uno fue a juicio y el otro se sentó a acordar; Víctor cierra con su «la minoría termina en juicio». Hacen falta dos personas más.",
+    R46: "Nuevo (7-12). La mecánica del duelo (@rodrigobecerra__, 16.583 ♥) sin actores: pantalla dividida JUICIO / ACUERDO con b-roll, Víctor narra en off y cierra a cámara con su «la minoría termina en juicio».",
     R47: "Nuevo (7-12). El giro (@josecano.abogado, 122.222 ♥): parece un consejo de trámite y la respuesta es «sentate a hablar con ellos». La casa y los hijos. Validar con Víctor.",
     R49: "Nuevo (7-12). Presentación humana (@abogadocecilio): Víctor caminando por San Pedro con un café. Lo que pidió en la reunión: humanizar. Él completa la línea entre corchetes.",
-    R48: "Nuevo (7-12). El escéptico (@ferloymx, guardado el 2-12): en la vereda, el que pregunta le discute cada respuesta. «Con mi socio somos amigos, no necesitamos nada firmado». Validar con Víctor.",
-    R51: "Nuevo (7-12). La pregunta en la calle: «si heredás un campo con tus hermanos, ¿qué hacen?», a gente de San Pedro, y Víctor explica por qué no coinciden. Tema del carrusel de @abogadas.amisocias (5.767 ♥).",
-    R50: "Nuevo (7-12). La escena (@errantipestrin, 345.985 ♥): el padre le pasa la empresa al hijo de palabra y el hijo pregunta lo que hay que preguntar. Hacen falta dos personas más. Validar con Víctor.",
+    R48: "Nuevo (7-12). El escéptico (@ferloymx, guardado el 2-12), en el estudio: el que pregunta le discute cada respuesta. «Con mi socio somos amigos, no necesitamos nada firmado». Validar con Víctor.",
+    R51: "Nuevo (7-12). La pizarra: Víctor dibuja un campo y tres hermanos que quieren cosas distintas. Tema del carrusel de @abogadas.amisocias (5.767 ♥). Hace falta una pizarra blanca. Validar con Víctor.",
+    R50: "Nuevo (7-12). El relato (como la historia de @estudio_lopezzampini, 467 comentarios): Víctor cuenta en off, sobre imágenes sin caras, cómo un padre le pasa la empresa al hijo de palabra; aparece a cámara al final. Validar con Víctor.",
     R43: "Nuevo (6-11). Fideicomiso sin campo: tengo un terreno pero no la plata para construir, con el ejemplo original de Jorge Cervantes. Tres formatos: A teleprompter con motion graphics, recomendada; B POV en un terreno; C chat de WhatsApp. Validar con Víctor.",
     R44: "Nuevo (6-11). Fideicomiso sin campo: entrar a un fideicomiso para comprar en pozo y las cinco cosas que tiene que decir el contrato (de los carruseles de Lucía Rivoiro). Tres formatos: A papel en la mesa, recomendada; B respuesta a una pregunta; C el banco. Validar con Víctor.",
     R45: "Nuevo (6-11). Fideicomiso sin campo: hijos chicos, ¿quién maneja lo que les dejás? (de Sofía Sola, sin cifras ni promesas). Tres formatos: A el consejo en el café, recomendada; B falsa entrevista; C clip de podcast. Validar con Víctor.",
