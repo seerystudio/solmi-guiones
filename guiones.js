@@ -822,7 +822,7 @@ window.GUIONES.estudios = {
    con tanda.py: si cambia el guion, se cambia allá y se vuelve a generar. */
 window.GUIONES.tanda = {
  "titulo": "Para grabar ahora",
- "resumen": "Reels para que la gente escriba (R46–R51, diciembre: seis formatos nuevos, uno distinto por reel y sin enumerar; R43–R45, fideicomiso sin campo, nuevos del 6-11; R37–R42, fideicomiso y campo, del 5-11; R41 y R42 con dos opciones; R33–R36, contratos agrarios), cada uno con tres versiones, su referencia al lado y sus propios arranques y cierres. Abre en la recomendada; la jornada no repite formato",
+ "resumen": "Reels para que la gente escriba (R47 y R52–R55, del 11-12, con la voz de los últimos reels; R46–R51, diciembre: formatos nuevos y sin enumerar; R43–R45, fideicomiso sin campo, nuevos del 6-11; R37–R42, fideicomiso y campo, del 5-11; R41 y R42 con dos opciones; R33–R36, contratos agrarios), cada uno con tres versiones, su referencia al lado y sus propios arranques y cierres. Abre en la recomendada; la jornada no repite formato",
  "items": [
   {
    "r": "R47",
@@ -11197,11 +11197,14 @@ window.GUIONES.tanda = {
 /* La jornada: los 7 que se graban (2026-10-19, siete formatos distintos), en orden de escenografía (podcast → escritorio → de pie → teleprompter → oficina).
    Elegidos el 18/10/2026 entre R9–R20. El resto queda guionado para más adelante. */
 window.GUIONES.jornada = {
-  orden: ["R46", "R47", "R49", "R48", "R51", "R50", "R43", "R44", "R45", "R37", "R38", "R39", "R40", "R41", "R42", "R33", "R34", "R35", "R36", "R26", "R9", "R25", "R31", "R23", "R28", "R30", "R29", "R24", "R27", "R22"],
+  orden: ["R47", "R52", "R46", "R55", "R53", "R48", "R54", "R51", "R50", "R43", "R44", "R45", "R37", "R38", "R39", "R40", "R41", "R42", "R33", "R34", "R35", "R36", "R26", "R9", "R25", "R31", "R23", "R28", "R30", "R29", "R24", "R27", "R22"],
   porque: {
-    R46: "Nuevo (7-12). La mecánica del duelo (@rodrigobecerra__, 16.583 ♥) sin actores: pantalla dividida JUICIO / ACUERDO con b-roll, Víctor narra en off y cierra a cámara con su «la minoría termina en juicio».",
-    R47: "Nuevo (7-12). El giro (@josecano.abogado, 122.222 ♥): parece un consejo de trámite y la respuesta es «sentate a hablar con ellos». La casa y los hijos. Validar con Víctor.",
-    R49: "Nuevo (7-12). Presentación humana (@abogadocecilio): Víctor caminando por San Pedro con un café. Lo que pidió en la reunión: humanizar. Él completa la línea entre corchetes.",
+    R46: "Corregido (11-12). El duelo, como la referencia (@rodrigobecerra__, 16.583 ♥): dos comerciantes sentados uno al lado del otro, carteles JUICIO y ACUERDO, cada uno dice en primera persona cómo le fue en la misma situación. Hacen falta dos personas; Víctor cierra a cámara.",
+    R47: "Ajustado a las fiestas (11-12): sale antes del 24. El giro (@josecano.abogado): «en estas fiestas se junta toda la familia… hablá con ellos». Sigue al 1019, el que más chats trajo en la pauta. Validar con Víctor.",
+    R52: "Nuevo (11-12). ¿Qué es un fideicomiso? Con un terreno y un edificio: toda la información del reel de Jorge Cervantes, en POV como el R39. Trial B: la mesa con objetos (pasto, billetes, casco, caja, edificio de bloques), mismo texto. Validar con Víctor.",
+    R53: "Nuevo (11-12). El escéptico: «la casa sigue a nombre de mi papá, si total vivimos ahí». No va la misma semana que R48. Validar con Víctor.",
+    R54: "Nuevo (11-12). El relato en off: el campo sigue a nombre del abuelo. B-roll de campo y Víctor a cámara al final. Validar con Víctor.",
+    R55: "Nuevo (11-12). Pantalla dividida «lo que creés / lo que pasa»: un trabajo grande para un cliente de confianza, de palabra. Validar con Víctor.",
     R48: "Nuevo (7-12). El escéptico (@ferloymx, guardado el 2-12), en el estudio: el que pregunta le discute cada respuesta. «Con mi socio somos amigos, no necesitamos nada firmado». Validar con Víctor.",
     R51: "Nuevo (7-12). La pizarra: Víctor dibuja un campo y tres hermanos que quieren cosas distintas. Tema del carrusel de @abogadas.amisocias (5.767 ♥). Hace falta una pizarra blanca. Validar con Víctor.",
     R50: "Nuevo (7-12). El relato (como la historia de @estudio_lopezzampini, 467 comentarios): Víctor cuenta en off, sobre imágenes sin caras, cómo un padre le pasa la empresa al hijo de palabra; aparece a cámara al final. Validar con Víctor.",
