@@ -825,6 +825,376 @@ window.GUIONES.tanda = {
  "resumen": "Reels para que la gente escriba (R46–R51, diciembre: seis formatos nuevos, uno distinto por reel y sin enumerar; R43–R45, fideicomiso sin campo, nuevos del 6-11; R37–R42, fideicomiso y campo, del 5-11; R41 y R42 con dos opciones; R33–R36, contratos agrarios), cada uno con tres versiones, su referencia al lado y sus propios arranques y cierres. Abre en la recomendada; la jornada no repite formato",
  "items": [
   {
+   "r": "R47",
+   "tipo": "El giro",
+   "titulo": "En estas fiestas, la charla de la casa",
+   "meta": "Duración ≈45 s",
+   "ej": "DcrT6UdRVLv",
+   "ejde": "El giro · @josecano.abogado",
+   "nota": "Estructura: problema planteado como consejo (0:00–0:06) → el giro (0:07–0:13) → explicación del problema (0:14–0:25) → solución (0:26) → explicación (0:34) → pedido. Publicar antes del 24-12 (si sale después, usar el arranque sin fiestas). Como el ejemplo: un corte por frase, cada uno en un rincón distinto de la oficina (escritorio, biblioteca, mapa, ventana), Víctor de pie y suelto. La pausa antes del giro es lo que hace el reel: «…» y corte. Tono sereno, sin dramatizar. ⚠️ No decir «evitás la sucesión» ni prometer que no se van a pelear.",
+   "lineas": [
+    [
+     "0:00",
+     "V",
+     "En estas fiestas se junta toda la familia. Si querés que tus hijos no se peleen por la casa el día que no estés, hay una sola cosa que tenés que hacer en esa mesa…",
+     "En pantalla: placa: LA CASA Y TUS HIJOS"
+    ],
+    [
+     "0:07",
+     "V",
+     "…hablar con ellos. Mientras estás.",
+     "En pantalla: corte a otro rincón de la oficina"
+    ],
+    [
+     "0:10",
+     "V",
+     "Sí, ya sé. Esperabas un trámite. El trámite viene después.",
+     ""
+    ],
+    [
+     "0:14",
+     "V",
+     "En las familias que vemos, el problema casi nunca es que se lleven mal. Es que se llevan bien y nadie habló nada.",
+     "En pantalla: EL PROBLEMA"
+    ],
+    [
+     "0:21",
+     "V",
+     "Y el día de mañana, cada uno cree que papá quería lo mismo que él.",
+     ""
+    ],
+    [
+     "0:26",
+     "V",
+     "Por eso primero la charla. Y después sí, dejarlo por escrito. Con qué herramienta, depende de cada familia: por eso la idea es verlo juntos.",
+     "A validar · En pantalla: LA SOLUCIÓN"
+    ],
+    [
+     "0:34",
+     "V",
+     "Lo que se dice en la mesa se olvida. Lo que queda escrito, no.",
+     ""
+    ]
+   ],
+   "cierre": "Si tenés una casa a tu nombre y querés dejarla ordenada, comentá CASA o mandanos un mensaje.",
+   "hooks": [
+    "Si querés que tus hijos no se peleen por la casa el día que no estés, hay una sola cosa que tenés que hacer…",
+    "El error que más vemos en las familias con una casa no es un papel que falta.",
+    "¿Querés dejarles la casa ordenada a tus hijos? No empieces por la escribanía.",
+    "«Ya les dije a mis hijos lo que quiero. Ellos saben.» Bueno… ¿y ellos qué te dijeron?",
+    "Lo primero para ordenar una herencia no lo hace un abogado.",
+    "Tus hijos se llevan bárbaro. Justamente por eso, escuchá esto.",
+    "Hay una charla que vale más que cualquier trámite.",
+    "Antes del testamento, antes de la donación, antes de todo: esto."
+   ],
+   "cierres": [
+    "Si tenés una casa a tu nombre y querés dejarla ordenada, comentá CASA o mandanos un mensaje.",
+    "Si ya tuviste la charla y querés dejarlo por escrito, comentá CASA o mandanos un mensaje.",
+    "Si no sabés cómo empezar esa charla, comentá CASA o mandanos un mensaje y la pensamos juntos."
+   ],
+   "hookIdx": 0,
+   "versiones": [],
+   "recomendacion": ""
+  },
+  {
+   "r": "R52",
+   "tipo": "POV",
+   "titulo": "¿Qué es un fideicomiso? Con un terreno y un edificio",
+   "meta": "Duración ≈60 s",
+   "ej": "CzsLyJKMxE0",
+   "ejde": "Explicado con un ejemplo · @jorgecervantesmx",
+   "nota": "Estructura: problema (0:00–0:08) → explicación del problema y la pregunta de la referencia (0:08–0:21) → solución (0:22) → explicación de la solución (0:25–1:05) → pedido. Como el R39: Víctor de pie junto al mapa, mira a la cámara cuando contesta; Emanuel pregunta en off desde atrás de la cámara (sus preguntas van en placa arriba, como en el R39). Insertos a pantalla completa en 0:33 (los tres aportes entran en una caja) y 0:50 (el edificio se reparte), nada encima de Víctor. ⚠️ No decir que «protege de todo» ni que «evita impuestos»: la referencia tampoco lo dice.",
+   "lineas": [
+    [
+     "0:00",
+     "E",
+     "Víctor, tengo un terreno donde se puede construir. Pero no tengo la plata, ni sé cómo hacer una obra.",
+     "En pantalla: TENGO EL TERRENO. ¿Y LA OBRA?"
+    ],
+    [
+     "0:05",
+     "V",
+     "¿Y conocés a alguien que tenga la plata o que sepa construir?",
+     ""
+    ],
+    [
+     "0:08",
+     "E",
+     "Sí, pero nadie quiere poner plata en un terreno que es mío. Y yo no quiero poner el terreno sin saber qué me toca.",
+     "En pantalla: EL PROBLEMA"
+    ],
+    [
+     "0:15",
+     "V",
+     "Ese es el punto: cómo le das seguridad a los dos. Al que pone el terreno y al que pone la plata o la obra.",
+     "En pantalla: ¿CÓMO SE CUIDA A LOS DOS?"
+    ],
+    [
+     "0:22",
+     "V",
+     "Una forma es un fideicomiso.",
+     "En pantalla: LA SOLUCIÓN"
+    ],
+    [
+     "0:24",
+     "E",
+     "¿Y eso qué es?",
+     ""
+    ],
+    [
+     "0:25",
+     "V",
+     "Es un contrato por el cual una persona aporta bienes con una finalidad determinada, y le encarga tanto el objetivo como esos bienes a un fiduciario.",
+     "A validar · En pantalla: FIDEICOMISO"
+    ],
+    [
+     "0:33",
+     "V",
+     "En tu caso: vos aportás el terreno, los inversores la plata y el constructor la obra. Y queda escrito para qué: hacer un edificio de departamentos.",
+     "A validar · En pantalla: terreno · plata · obra → EL EDIFICIO"
+    ],
+    [
+     "0:42",
+     "E",
+     "¿Y quién se queda con el terreno mientras tanto?",
+     ""
+    ],
+    [
+     "0:44",
+     "V",
+     "El fiduciario. Es el encargado y el obligado a cuidar esos bienes y a que se cumpla el objetivo.",
+     "A validar · En pantalla: FIDUCIARIO"
+    ],
+    [
+     "0:50",
+     "V",
+     "Los que aportan son los fiduciantes. Y cuando el edificio está terminado, lo que deja el negocio se reparte entre ellos, como beneficiarios: unidades o lo de la venta, según se haya acordado.",
+     "A validar · En pantalla: FIDUCIANTES · BENEFICIARIOS"
+    ],
+    [
+     "0:59",
+     "V",
+     "Es un mecanismo para hacer negocios con seguridad jurídica para todas las partes. Pero no siempre hace falta: primero vemos el proyecto y después qué herramienta usar.",
+     ""
+    ]
+   ],
+   "cierre": "Si tenés un terreno y un proyecto con otros, comentá CONSULTA o mandanos un mensaje.",
+   "hooks": [
+    "Víctor, ¿qué es un fideicomiso? Explicámelo como si tuviera un terreno.",
+    "Tenés un terreno, otro tiene la plata y otro sabe construir. ¿Cómo se cuidan los tres?",
+    "Nadie pone plata en un terreno ajeno. Salvo que exista esto.",
+    "¿Fideicomiso? Te lo explicamos con un terreno y un edificio."
+   ],
+   "cierres": [],
+   "hookIdx": 0,
+   "versiones": [],
+   "recomendacion": ""
+  },
+  {
+   "r": "R53",
+   "tipo": "El escéptico",
+   "titulo": "«Lo de mi papá quedó a medias»",
+   "meta": "Duración ≈45 s",
+   "ej": "DgdaAxtH3A8",
+   "ejde": "El escéptico · @ferloymx",
+   "nota": "Estructura: problema planteado como excusa (0:00–0:09) → explicación del problema (0:10–0:27) → solución (0:28) → explicación (0:35) → pedido. Víctor sentado al escritorio, relajado; Emanuel en off con la mano del micrófono en cuadro, como el R48. Las objeciones de Emanuel van en placa arriba. Tono de charla, nunca de reto. ⚠️ No nombrar plazos, costos ni «sucesión» en el gancho (la palabra que usa Alicia es «quedó a medias»). ⚠️ BRIEF §10: es la sucesión ordenada, antes del conflicto; si ya hay pelea entre hermanos, es de Sergio Rosa.",
+   "lineas": [
+    [
+     "0:00",
+     "E",
+     "Víctor, la casa sigue a nombre de mi papá. Pero si total vivimos ahí, ¿qué problema hay?",
+     "En pantalla: LA CASA SIGUE A NOMBRE DE PAPÁ"
+    ],
+    [
+     "0:05",
+     "V",
+     "Mientras nadie quiera hacer nada con la casa, ninguno.",
+     ""
+    ],
+    [
+     "0:08",
+     "E",
+     "¿Ves? Entonces no pasa nada.",
+     ""
+    ],
+    [
+     "0:10",
+     "V",
+     "No pasa nada hasta que alguno de los hermanos la quiere vender, o precisa su parte, o la quieren alquilar. Ahí descubren que no se puede hacer nada sin terminar lo que quedó pendiente.",
+     "A validar · En pantalla: EL PROBLEMA"
+    ],
+    [
+     "0:19",
+     "E",
+     "Bueno, lo hacemos ese día.",
+     ""
+    ],
+    [
+     "0:21",
+     "V",
+     "Ese día capaz ya no están todos de acuerdo. Y cuantos más años pasan, más gente tiene que firmar.",
+     "A validar"
+    ],
+    [
+     "0:27",
+     "E",
+     "¿Y entonces?",
+     ""
+    ],
+    [
+     "0:28",
+     "V",
+     "Simple: hacerlo ahora, que todavía se llevan bien. Primero vemos qué quedó pendiente y después cómo se termina.",
+     "En pantalla: LA SOLUCIÓN"
+    ],
+    [
+     "0:35",
+     "V",
+     "La clave es hacerlo con tiempo y por escrito. Lo que hoy es un trámite, mañana puede ser una pelea.",
+     ""
+    ]
+   ],
+   "cierre": "Si la casa de tus padres sigue a su nombre, comentá CASA o mandanos un mensaje.",
+   "hooks": [
+    "Víctor, la casa sigue a nombre de mi viejo. ¿Es un problema?",
+    "«Lo de papá quedó a medias.» ¿Te suena?"
+   ],
+   "cierres": [],
+   "hookIdx": 0,
+   "versiones": [],
+   "recomendacion": ""
+  },
+  {
+   "r": "R54",
+   "tipo": "El relato en off",
+   "titulo": "El campo sigue a nombre del abuelo",
+   "meta": "Duración ≈50 s",
+   "ej": "DbjC1NNFXOZ",
+   "ejde": "El relato · @estudio_lopezzampini",
+   "nota": "Estructura: problema contado como historia (0:00–0:14) → explicación del problema (0:15–0:27) → solución (0:28) → explicación (0:38) → pedido. B-roll de campo a pantalla completa en el off (tranquera, alambrado, una foto vieja en blanco y negro de un hombre en el campo, la cosecha, una carpeta de papeles); Víctor a cámara en el campo desde 0:28, como el R37. Se graba en la misma salida que el b-roll de campo. ⚠️ No decir que «se pierde el campo» ni nombrar plazos o impuestos. ⚠️ BRIEF §10: sucesión ordenada, sin pelea.",
+   "lineas": [
+    [
+     "0:00",
+     "V",
+     "El campo lo compró el abuelo. Lo trabajó el papá. Hoy lo trabajan los nietos.",
+     "En off · En pantalla: EL CAMPO DEL ABUELO"
+    ],
+    [
+     "0:06",
+     "V",
+     "Pero en los papeles, sigue a nombre del abuelo.",
+     "En off"
+    ],
+    [
+     "0:09",
+     "V",
+     "Y mientras todo anda, nadie lo nota. Se siembra, se cosecha, se reparte como siempre.",
+     "En off"
+    ],
+    [
+     "0:15",
+     "V",
+     "El día que hay que arrendarlo, pedir un crédito o vender una parte, hace falta la firma de todos los que heredaron. De dos generaciones. Algunos ya ni viven en la zona.",
+     "En off · A validar · En pantalla: EL PROBLEMA"
+    ],
+    [
+     "0:25",
+     "V",
+     "Y el campo queda trabado.",
+     "En off"
+    ],
+    [
+     "0:28",
+     "V",
+     "En el estudio lo que sugerimos primero es sentarse en familia y ver qué quedó pendiente. Después, cómo sigue: quién lo trabaja, cómo se decide y cómo se reparte.",
+     "A cámara · A validar · En pantalla: LA SOLUCIÓN"
+    ],
+    [
+     "0:38",
+     "V",
+     "No todas las herramientas son iguales; eso depende de cada familia. Por eso la idea es verlo juntos.",
+     "A cámara"
+    ]
+   ],
+   "cierre": "Si en tu familia hay un campo que sigue a nombre de alguien que ya no está, comentá CONSULTA o mandanos un mensaje.",
+   "hooks": [
+    "Tres generaciones trabajaron este campo. En los papeles, sigue a nombre de uno solo.",
+    "El campo es de la familia. El problema es que en los papeles sigue a nombre del abuelo."
+   ],
+   "cierres": [],
+   "hookIdx": 0,
+   "versiones": [],
+   "recomendacion": ""
+  },
+  {
+   "r": "R55",
+   "tipo": "Pantalla dividida",
+   "titulo": "Un trabajo grande, de palabra",
+   "meta": "Duración ≈45 s",
+   "ej": "Dd_sHWmRJ9b",
+   "ejde": "La mecánica del duelo · @rodrigobecerra__",
+   "nota": "Estructura: problema (0:00–0:03) → explicación del problema en paralelo (0:04–0:22) → solución (0:27) → explicación (0:35) → pedido. Pantalla partida al medio, cada mitad con su b-roll (izquierda: un apretón de manos, el trabajo arrancando; derecha: una factura que no cierra, un celular con un mensaje sin contestar, el trabajo a medio hacer). Se puede grabar en el mismo comercio o taller del b-roll de R46 y R50. Víctor a cámara desde 0:23, en la oficina. ⚠️ No decir que «un mensaje de WhatsApp vale como contrato» ni que «sin papel no podés cobrar»: a validar cómo lo dice él.",
+   "lineas": [
+    [
+     "0:00",
+     "V",
+     "Un cliente de confianza te pide un trabajo grande. Lo arreglan de palabra.",
+     "En off · En pantalla: LO QUE CREÉS · LO QUE PASA"
+    ],
+    [
+     "0:04",
+     "V",
+     "Lo que creés: es de confianza, siempre me pagó.",
+     "En off · En pantalla: izquierda: LO QUE CREÉS"
+    ],
+    [
+     "0:08",
+     "V",
+     "Lo que pasa: a mitad del trabajo suben los materiales, y él se acuerda de otro precio.",
+     "En off · En pantalla: derecha: LO QUE PASA"
+    ],
+    [
+     "0:14",
+     "V",
+     "Lo que creés: si hay un cambio, lo hablamos.",
+     "En off · En pantalla: izquierda"
+    ],
+    [
+     "0:17",
+     "V",
+     "Lo que pasa: cada uno se acuerda distinto, y no hay nada escrito que diga qué arreglaron.",
+     "En off · En pantalla: derecha · EL PROBLEMA"
+    ],
+    [
+     "0:23",
+     "V",
+     "No es desconfiar. De palabra, cada uno se acuerda distinto.",
+     "A cámara"
+    ],
+    [
+     "0:27",
+     "V",
+     "Simple: un presupuesto aceptado por escrito antes de empezar. Qué se hace, a qué precio, cuándo se paga y qué pasa si algo cambia.",
+     "A cámara · A validar · En pantalla: LA SOLUCIÓN"
+    ],
+    [
+     "0:35",
+     "V",
+     "No se trata solamente de cerrar el trabajo. Se trata de saber qué cerraste.",
+     "A cámara"
+    ]
+   ],
+   "cierre": "Si trabajás con clientes de palabra, comentá CONSULTA o mandanos un mensaje.",
+   "hooks": [
+    "De palabra, cada uno se acuerda distinto.",
+    "Un cliente de confianza, un trabajo grande, nada escrito. Lo que creés y lo que pasa."
+   ],
+   "cierres": [],
+   "hookIdx": 0,
+   "versiones": [],
+   "recomendacion": ""
+  },
+  {
    "r": "R46",
    "tipo": "Pantalla dividida",
    "titulo": "Juicio o acuerdo: el mismo problema, dos caminos",
@@ -903,78 +1273,6 @@ window.GUIONES.tanda = {
     "Si tenés un problema con un proveedor, un cliente o un socio y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
     "Si estás pensando ir a un abogado y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
     "Si estás del lado del de la izquierda y querés pasarte al de la derecha, comentá CONSULTA o mandanos un mensaje."
-   ],
-   "hookIdx": 0,
-   "versiones": [],
-   "recomendacion": ""
-  },
-  {
-   "r": "R47",
-   "tipo": "El giro",
-   "titulo": "Si querés que tus hijos no se peleen por la casa",
-   "meta": "Duración ≈45 s",
-   "ej": "DcrT6UdRVLv",
-   "ejde": "El giro · @josecano.abogado",
-   "nota": "Estructura: problema planteado como consejo (0:00–0:04) → el giro (0:05–0:12) → explicación del problema (0:13–0:26) → solución (0:27) → explicación (0:35) → pedido. Como el ejemplo: un corte por frase, cada uno en un rincón distinto de la oficina (escritorio, biblioteca, mapa, ventana), Víctor de pie y suelto. La pausa antes del giro es lo que hace el reel: «…» y corte. Tono sereno, sin dramatizar. ⚠️ No decir «evitás la sucesión» ni prometer que no se van a pelear.",
-   "lineas": [
-    [
-     "0:00",
-     "V",
-     "Si querés que tus hijos no se peleen por la casa el día que no estés, hay una sola cosa que tenés que hacer…",
-     "En pantalla: placa: LA CASA Y TUS HIJOS"
-    ],
-    [
-     "0:05",
-     "V",
-     "…sentarte a hablar con ellos. Hoy. Mientras estás.",
-     "En pantalla: corte a otro rincón de la oficina"
-    ],
-    [
-     "0:09",
-     "V",
-     "Sí, ya sé. Esperabas un trámite. El trámite viene después.",
-     ""
-    ],
-    [
-     "0:13",
-     "V",
-     "En las familias que vemos, el problema casi nunca es que se lleven mal. Es que se llevan bien y nadie habló nada.",
-     "En pantalla: EL PROBLEMA"
-    ],
-    [
-     "0:20",
-     "V",
-     "Uno quiere vender. Otro quiere quedarse. Otro la quiere alquilar. Y todos creen que papá quería lo mismo que ellos.",
-     ""
-    ],
-    [
-     "0:27",
-     "V",
-     "Por eso primero la charla. Y después sí, dejarlo por escrito: un testamento, una donación o un fideicomiso, según cada familia.",
-     "A validar · En pantalla: LA SOLUCIÓN"
-    ],
-    [
-     "0:35",
-     "V",
-     "Lo que se dice en la mesa se olvida. Lo que queda escrito, no.",
-     ""
-    ]
-   ],
-   "cierre": "Si tenés una casa a tu nombre y querés dejarla ordenada, comentá CASA o mandanos un mensaje.",
-   "hooks": [
-    "Si querés que tus hijos no se peleen por la casa el día que no estés, hay una sola cosa que tenés que hacer…",
-    "El error que más vemos en las familias con una casa no es un papel que falta.",
-    "¿Querés dejarles la casa ordenada a tus hijos? No empieces por la escribanía.",
-    "«Ya les dije a mis hijos lo que quiero. Ellos saben.» Bueno… ¿y ellos qué te dijeron?",
-    "Lo primero para ordenar una herencia no lo hace un abogado.",
-    "Tus hijos se llevan bárbaro. Justamente por eso, escuchá esto.",
-    "Hay una charla que vale más que cualquier trámite.",
-    "Antes del testamento, antes de la donación, antes de todo: esto."
-   ],
-   "cierres": [
-    "Si tenés una casa a tu nombre y querés dejarla ordenada, comentá CASA o mandanos un mensaje.",
-    "Si ya tuviste la charla y querés dejarlo por escrito, comentá CASA o mandanos un mensaje.",
-    "Si no sabés cómo empezar esa charla, comentá CASA o mandanos un mensaje y la pensamos juntos."
    ],
    "hookIdx": 0,
    "versiones": [],
