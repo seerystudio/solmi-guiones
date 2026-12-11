@@ -527,45 +527,110 @@ function marcarCambio(){
   if (NUBE){ clearTimeout(tSubir); tSubir = setTimeout(subir, 1500); }
 }
 function estadoLocal(){ const o = {}; CLAVES.forEach(k => { const v = store.get(k, null); if (v !== null) o[k] = v; }); return o; }
+/* Dos aparatos a la vez (2026-12-11): antes, cada subida pisaba la planilla entera con lo de este aparato, y lo que
+   otro había guardado mientras esta página estaba abierta se perdía. Ahora se guarda una «base» (lo último que este
+   aparato y la planilla tuvieron en común) y, antes de subir, se mezcla dato por dato: lo que cambió acá gana; lo que
+   no se tocó acá toma lo de la planilla (también si allá se borró). */
+const igual = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const esObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
+function leerBase(){ try { return JSON.parse(localStorage.getItem('sv-base') || 'null'); } catch { return null; } }
+function guardarBase(e){ try { localStorage.setItem('sv-base', JSON.stringify(e || {})); } catch {} }
+function fusionar(nube, local, base){
+  nube = nube || {}; base = base || {};
+  const out = {};
+  new Set([...Object.keys(nube), ...Object.keys(local), ...Object.keys(base)]).forEach(k => {
+    const n = nube[k], l = local[k], b = base[k];
+    if (esObj(n) || esObj(l) || esObj(b)){
+      const N = esObj(n) ? n : {}, L = esObj(l) ? l : {}, B = esObj(b) ? b : {}, r = {};
+      new Set([...Object.keys(N), ...Object.keys(L), ...Object.keys(B)]).forEach(i => {
+        const v = igual(L[i], B[i]) ? N[i] : L[i];
+        if (v !== undefined) r[i] = v;
+      });
+      out[k] = r;
+    } else {
+      const v = igual(l, b) ? n : l;
+      if (v !== undefined && v !== null) out[k] = v;
+    }
+  });
+  return out;
+}
+let renderPendiente = false;
+function aplicarEstado(e){
+  CLAVES.forEach(k => { if (k in e) localStorage.setItem(k, JSON.stringify(e[k])); else localStorage.removeItem(k); });
+  resp = store.get('sv-resp', {}); ed = store.get('sv-ed', {}); ver = store.get('sv-ver', {}); hecho = store.get('sv-hecho', {}); fijo = store.get('sv-fijo', {}); conf = store.get('sv-conf', {}); hkx = store.get('sv-hkx', {});
+  perfil = cargarPerfil(store.get('sv-perfil', {})); delete perfil.foto;
+  piezas = store.get(PZK, []);
+  /* si está escribiendo, no se le redibuja la página encima: se hace cuando suelta el campo */
+  const a = document.activeElement;
+  if (a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) { renderPendiente = true; return; }
+  redibujar();
+}
+function redibujar(){ renderPendiente = false; render(); despuesDeRender(); if (!document.body.classList.contains('list')) apply(); }
+document.addEventListener('focusout', () => setTimeout(() => { if (renderPendiente && !(document.activeElement || {}).isContentEditable) redibujar(); }, 300));
+const leerNube = async () => (await fetch(NUBE + '?t=' + encodeURIComponent(TABLERO) + '&_=' + Date.now(), {cache: 'no-store'})).json();
 async function subir(keep){
   if (!NUBE) return;
-  const fecha = leerN('sv-cambio');
+  let fecha = leerN('sv-cambio');
   if (!fecha || fecha <= leerN('sv-subido')) return;
   if (subiendo && !keep){ clearTimeout(tSubir); tSubir = setTimeout(subir, 1500); return; }
   subiendo = true;
   try {
-    const r = await fetch(NUBE, {method: 'POST', keepalive: !!keep, body: JSON.stringify({t: TABLERO, fecha, estado: estadoLocal(), filas: filasTodo()})});
+    let estado = estadoLocal();
+    if (!keep){
+      /* si otro aparato guardó desde la última vez que este se sincronizó, primero se mezcla */
+      const o = await leerNube();
+      if (o.ok && o.estado && o.fecha > leerN('sv-subido')){
+        const base = leerBase();
+        estado = fusionar(o.estado, estado, base || {});
+        if (!igual(estado, estadoLocal())) aplicarEstado(estado);
+        fecha = Math.max(fecha, o.fecha + 1); anotarN('sv-cambio', fecha);
+      }
+    }
+    const r = await fetch(NUBE, {method: 'POST', keepalive: !!keep, body: JSON.stringify({t: TABLERO, fecha, estado, filas: filasTodo()})});
     const o = await r.json();
     if (!o.ok) throw 0;
-    anotarN('sv-subido', fecha);
+    anotarN('sv-subido', fecha); guardarBase(estado);
     if (!keep) toast('Guardado en la nube · ' + hora());
   } catch {
     if (!keep) toast('Sin conexión: quedó en este dispositivo y se sube solo cuando vuelva', 3500);
-  } finally { subiendo = false; }
+  } finally {
+    subiendo = false;
+    /* si escribió algo mientras subía, se sube también */
+    if (!keep && leerN('sv-cambio') > leerN('sv-subido')){ clearTimeout(tSubir); tSubir = setTimeout(subir, 1500); }
+  }
 }
+let bajando = false;
 async function bajar(){
-  if (!NUBE) return;
+  if (!NUBE || bajando) return;
+  bajando = true;
   try {
-    const o = await (await fetch(NUBE + '?t=' + encodeURIComponent(TABLERO))).json();
+    const o = await leerNube();
     if (!o.ok) return;
-    if (o.estado && o.fecha > leerN('sv-cambio') && !huboCambio){
-      CLAVES.forEach(k => { if (k in o.estado) localStorage.setItem(k, JSON.stringify(o.estado[k])); else localStorage.removeItem(k); });
-      anotarN('sv-cambio', o.fecha); anotarN('sv-subido', o.fecha);
-      resp = store.get('sv-resp', {}); ed = store.get('sv-ed', {}); ver = store.get('sv-ver', {}); hecho = store.get('sv-hecho', {}); fijo = store.get('sv-fijo', {}); conf = store.get('sv-conf', {}); hkx = store.get('sv-hkx', {});
-      perfil = cargarPerfil(store.get('sv-perfil', {})); delete perfil.foto;
-      piezas = store.get(PZK, []);
-      render(); despuesDeRender(); if (!document.body.classList.contains('list')) apply();
-      toast('Traje lo último que escribiste · ' + hora(new Date(o.fecha)), 2500);
+    const pendiente = leerN('sv-cambio') > leerN('sv-subido');
+    if (o.estado && o.fecha > leerN('sv-subido')){
+      const base = leerBase();
+      /* sin cambios propios sin subir: se trae lo de la planilla tal cual. Con cambios: se mezcla y se sube */
+      const est = pendiente ? fusionar(o.estado, estadoLocal(), base || {}) : o.estado;
+      if (!igual(est, estadoLocal())){
+        aplicarEstado(est);
+        toast('Traje lo último guardado · ' + hora(new Date(o.fecha)), 2500);
+      }
+      guardarBase(o.estado); anotarN('sv-subido', o.fecha);
+      if (pendiente){ anotarN('sv-cambio', Math.max(leerN('sv-cambio'), o.fecha + 1)); subir(); }
+      else anotarN('sv-cambio', o.fecha);
     } else {
+      if (o.estado && !leerBase()) guardarBase(o.estado);
       /* lo escrito antes de que existiera la nube no tiene fecha de cambio: se sube igual */
       if (!o.estado && !leerN('sv-cambio') && Object.keys(estadoLocal()).length) anotarN('sv-cambio', Date.now());
       subir();
     }
-  } catch {}
+  } catch {} finally { bajando = false; }
 }
 addEventListener('online', () => subir());
 addEventListener('pagehide', () => subir(true));
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') subir(true); });
+/* al volver a la pestaña (o al celular) se trae lo que haya cambiado en otro aparato */
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') subir(true); else bajar(); });
+addEventListener('focus', () => bajar());
 let resp = store.get('sv-resp', {});
 /* textos de los guiones editables en la página. Cada edición guarda el texto nuevo y el original de ese momento:
    si después el guion cambia en guiones.js, la edición vieja no pisa la versión nueva. */
