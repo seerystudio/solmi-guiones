@@ -452,7 +452,7 @@ body.list .piez{width:auto}
 </head>
 <body>
 <div class="bar">
-  <h1><i></i>Solmi &amp; Asociados<small>guiones · primeros videos</small></h1>
+  <h1><i></i>Solmi &amp; Asociados<small>guiones</small></h1>
   <span class="sp"></span>
   <select class="chip" id="jump" aria-label="Ir al formato"></select>
   <button class="chip" id="enviar">Enviar <span id="prog"></span></button>
@@ -485,7 +485,7 @@ body.list .piez{width:auto}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="alerta" id="alerta" hidden>Este navegador no está guardando lo que escribís (puede ser una ventana privada). Antes de cerrar, tocá «Enviar» o bajate un respaldo.</div>
 
-<script src="guiones.js?v=2026-12-11d"></script>
+<script src="guiones.js?v=2026-12-11e"></script>
 <script>
 const D = window.GUIONES;
 const $ = s => document.querySelector(s);
@@ -721,7 +721,7 @@ function renderRef(r){
 function prog(){
   let h = 0, t = 0;
   D.refs.forEach(r => r.guiones.forEach(g => { h += hechas(r.n + g.v, g); t += nV(g); }));
-  $('#prog').textContent = h + '/' + t;
+  $('#prog').textContent = ARCHIVO ? '' : h + '/' + t;
   return [h, t];
 }
 function renderIdeas(I = D.ideas, pre = 'idea'){
@@ -1101,17 +1101,21 @@ function irAPieza(id){
 }
 
 /* el recorrido de arriba y las flechas entre una fila y la siguiente */
+/* Archivo (2026-12-11, Emanuel): la intro de las «Trece preguntas», los 3 fijados, las filas 01–03 de la primera tanda y
+   la 04 de estudios ya no se muestran. Sus datos siguen en guiones.js y lo que respondió Víctor sigue viajando a la
+   planilla (filasTodo). Para volver a verlas: ARCHIVO = false. */
+const ARCHIVO = true;
 const RECORRIDO = (D.tanda ? [{id: 'G', t: 'Para grabar ahora'}, {id: 'M', t: 'Para más adelante'}, {id: 'H', t: 'Hechos'}, {id: 'V', t: 'Más ideas'}] : [])
-  .concat(D.fijados ? [{id: 'F', t: 'Los 3 fijados'}] : [])
-  .concat(D.refs.map(r => ({id: r.n, t: String(r.n).padStart(2,'0') + ' · ' + r.formato})))
-  .concat(D.ideas ? [{id: D.ideas.n, t: 'Otros formatos'}] : [])
-  .concat(D.estudios ? [{id: D.estudios.n, t: 'Estudios que hacen lo mismo'}] : [])
+  .concat(!ARCHIVO && D.fijados ? [{id: 'F', t: 'Los 3 fijados'}] : [])
+  .concat((ARCHIVO ? [] : D.refs).map(r => ({id: r.n, t: String(r.n).padStart(2,'0') + ' · ' + r.formato})))
+  .concat(!ARCHIVO && D.ideas ? [{id: D.ideas.n, t: 'Otros formatos'}] : [])
+  .concat(!ARCHIVO && D.estudios ? [{id: D.estudios.n, t: 'Estudios que hacen lo mismo'}] : [])
   ;
 const FLUJO = {
   '0': 'Lo primero: lo que se graba ahora',
   'G': 'Los que quedan para la próxima',
   'M': 'Y para las próximas, más ideas con los mismos formatos',
-  'V': 'Arriba de todo, en el perfil, van los tres fijados',
+  'V': ARCHIVO ? '' : 'Arriba de todo, en el perfil, van los tres fijados',
   'P': 'Arriba de todo van los tres videos fijados',
   'F': 'Y después, los guiones, formato por formato',
   '1': 'El mismo tema, con otra mecánica',
@@ -1283,12 +1287,12 @@ function render(){
     ${D.intro.map(p => `<p>${esc(p)}</p>`).join('')}
     <ul>${D.reglas.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
   </div></section>`;
-  $('#world').innerHTML = intro + renderTanda() + renderPerfil() + renderFijados() + D.refs.map(r => `<section class="row" id="r${r.n}">
+  $('#world').innerHTML = (ARCHIVO ? '' : intro) + renderTanda() + renderPerfil() + (ARCHIVO ? '' : renderFijados()) + (ARCHIVO ? [] : D.refs).map(r => `<section class="row" id="r${r.n}">
     <div class="row-title"><span class="n">${String(r.n).padStart(2,'0')}</span><span class="f">${esc(r.formato)}</span><span class="m">${esc(r.resumen)}</span></div>
     ${renderRef(r)}
     <div class="scripts">${r.guiones.map(g => renderScript(r, g)).join('')}</div>
-  </section>`).join('') + renderIdeas() + renderIdeas(D.estudios, 'est');
-  $('#jump').innerHTML = `<option value="0">Ir a…</option>` + (D.tanda ? `<option value="G">▶ · Para grabar ahora</option><option value="M">⏸ · Para más adelante</option><option value="H">✓ · Hechos</option><option value="V">+ · Más ideas con los mismos formatos</option>` : '') + (P ? `<option value="P">IG · El perfil</option>` : '') + (D.fijados ? `<option value="F">★ · Los 3 fijados</option>` : '') + D.refs.map(r => `<option value="${r.n}">${String(r.n).padStart(2,'0')} · ${esc(r.formato)}</option>`).join('') + (D.ideas ? `<option value="${D.ideas.n}">${String(D.ideas.n).padStart(2,'0')} · ${esc(D.ideas.titulo)}</option>` : '') + (D.estudios ? `<option value="${D.estudios.n}">${String(D.estudios.n).padStart(2,'0')} · ${esc(D.estudios.titulo)}</option>` : '');
+  </section>`).join('') + (ARCHIVO ? '' : renderIdeas() + renderIdeas(D.estudios, 'est'));
+  $('#jump').innerHTML = `<option value="0">Ir a…</option>` + (D.tanda ? `<option value="G">▶ · Para grabar ahora</option><option value="M">⏸ · Para más adelante</option><option value="H">✓ · Hechos</option><option value="V">+ · Más ideas con los mismos formatos</option>` : '') + (P ? `<option value="P">IG · El perfil</option>` : '') + (!ARCHIVO && D.fijados ? `<option value="F">★ · Los 3 fijados</option>` : '') + (ARCHIVO ? [] : D.refs).map(r => `<option value="${r.n}">${String(r.n).padStart(2,'0')} · ${esc(r.formato)}</option>`).join('') + (!ARCHIVO && D.ideas ? `<option value="${D.ideas.n}">${String(D.ideas.n).padStart(2,'0')} · ${esc(D.ideas.titulo)}</option>` : '') + (!ARCHIVO && D.estudios ? `<option value="${D.estudios.n}">${String(D.estudios.n).padStart(2,'0')} · ${esc(D.estudios.titulo)}</option>` : '');
   prog();
 }
 /* guiones editables: lo que se escribe se guarda en sv-ed (viaja a la planilla) y se copia a la otra tarjeta del mismo reel */

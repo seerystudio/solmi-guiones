@@ -822,7 +822,7 @@ window.GUIONES.estudios = {
    con tanda.py: si cambia el guion, se cambia allá y se vuelve a generar. */
 window.GUIONES.tanda = {
  "titulo": "Para grabar ahora",
- "resumen": "Reels para que la gente escriba (R47 y R52–R55, del 11-12, con la voz de los últimos reels; R46–R51, diciembre: formatos nuevos y sin enumerar; R43–R45, fideicomiso sin campo, nuevos del 6-11; R37–R42, fideicomiso y campo, del 5-11; R41 y R42 con dos opciones; R33–R36, contratos agrarios), cada uno con tres versiones, su referencia al lado y sus propios arranques y cierres. Abre en la recomendada; la jornada no repite formato",
+ "resumen": "Reels para que la gente escriba (R47 y R52–R56, del 11-12, con la voz de los últimos reels; R46, R48, R50 y R51, diciembre: formatos nuevos y sin enumerar; R43–R45, fideicomiso sin campo, nuevos del 6-11; R37–R42, fideicomiso y campo, del 5-11; R41 y R42 con dos opciones; R33–R36, contratos agrarios), cada uno con tres versiones, su referencia al lado y sus propios arranques y cierres. Abre en la recomendada; la jornada no repite formato",
  "items": [
   {
    "r": "R47",
@@ -987,8 +987,171 @@ window.GUIONES.tanda = {
    ],
    "cierres": [],
    "hookIdx": 0,
-   "versiones": [],
-   "recomendacion": ""
+   "versiones": [
+    {
+     "r": "R52",
+     "v": "B",
+     "titulo": "La pizarra: ¿qué es un fideicomiso?",
+     "mecanica": "la pizarra",
+     "meta": "Duración ≈60 s",
+     "ej": "CzsLyJKMxE0",
+     "ejde": "Explicado con un ejemplo · @jorgecervantesmx",
+     "puntaje": 8,
+     "porque": "la misma información de Cervantes, pero el ejemplo se dibuja mientras se dice: se entiende sin audio y aprovecha la pizarra del R51",
+     "nota": "Estructura: problema (0:00–0:19) → solución (0:20) → explicación de la solución (0:24–0:59) → pedido. Pizarra blanca grande con fibrón negro y azul (la misma del R51), plano abierto con Víctor de costado; cada frase con su trazo, y un plano cerrado de la pizarra terminada al final. Dibujos simples: rectángulo, muñecos de palito, una caja, un edificio de rayas.",
+     "lineas": [
+      [
+       "0:00",
+       "V",
+       "Esto es un terreno donde se puede construir.",
+       "En pantalla: dibuja un rectángulo"
+      ],
+      [
+       "0:03",
+       "V",
+       "Su dueño no tiene la plata. Tampoco sabe hacer una obra.",
+       "En pantalla: un muñeco al lado del terreno"
+      ],
+      [
+       "0:07",
+       "V",
+       "Del otro lado hay gente que sí: alguien que pone la plata y alguien que sabe construir.",
+       "En pantalla: dos muñecos del otro lado"
+      ],
+      [
+       "0:13",
+       "V",
+       "Pero nadie pone plata en un terreno ajeno. Y el dueño no quiere poner el terreno sin saber qué le toca.",
+       "En pantalla: EL PROBLEMA · una raya entre los dos lados"
+      ],
+      [
+       "0:20",
+       "V",
+       "¿Cómo le das seguridad a los dos? Con un fideicomiso.",
+       "En pantalla: LA SOLUCIÓN · una caja al medio"
+      ],
+      [
+       "0:24",
+       "V",
+       "Es un contrato por el cual una persona aporta bienes con una finalidad determinada, y le encarga tanto el objetivo como esos bienes a un fiduciario.",
+       "A validar · En pantalla: escribe FIDEICOMISO arriba de la caja"
+      ],
+      [
+       "0:32",
+       "V",
+       "Todo lo que aportan entra acá. Y queda escrito para qué: un edificio de departamentos.",
+       "A validar · En pantalla: flechas de los tres a la caja · dibuja el edificio"
+      ],
+      [
+       "0:40",
+       "V",
+       "El fiduciario es el encargado y el obligado a cuidar esos bienes y a que se cumpla el objetivo.",
+       "A validar · En pantalla: escribe FIDUCIARIO adentro de la caja"
+      ],
+      [
+       "0:45",
+       "V",
+       "Los que aportan son los fiduciantes. Cuando el edificio está terminado, lo que deja se reparte entre ellos, como beneficiarios.",
+       "A validar · En pantalla: flechas del edificio a los tres muñecos"
+      ],
+      [
+       "0:53",
+       "V",
+       "Es un mecanismo para hacer negocios con seguridad jurídica para todas las partes. Pero no siempre hace falta: primero vemos el proyecto.",
+       ""
+      ]
+     ],
+     "cierre": "Si tenés un terreno y un proyecto con otros, comentá CONSULTA o mandanos un mensaje.",
+     "hooks": [],
+     "cierres": [],
+     "hookIdx": 0
+    },
+    {
+     "r": "R52",
+     "v": "C",
+     "titulo": "El escéptico: «el fideicomiso es para los que tienen mucha plata»",
+     "mecanica": "el escéptico",
+     "meta": "Duración ≈60 s",
+     "ej": "DgdaAxtH3A8",
+     "ejde": "El escéptico · @ferloymx",
+     "puntaje": 7,
+     "porque": "las dos ideas que tiene la gente del fideicomiso (que es para ricos y que es para esconder) sirven de gancho; la información de Cervantes entra como respuesta. No va la misma semana que R48 ni R53",
+     "nota": "Estructura: problema planteado como prejuicio (0:00–0:18) → solución (0:21) → explicación de la solución (0:33–0:58) → pedido. Como el R48: Víctor en el escritorio, Emanuel en off con la mano del micrófono en cuadro; las objeciones de Emanuel en placa arriba. Víctor no se enoja: contesta tranquilo. ⚠️ No decir que «protege de todo» ni que «no se puede embargar».",
+     "lineas": [
+      [
+       "0:00",
+       "E",
+       "Víctor, el fideicomiso es para los que tienen mucha plata, ¿no?",
+       "En pantalla: ¿ES PARA LOS QUE TIENEN PLATA?"
+      ],
+      [
+       "0:03",
+       "V",
+       "Para nada. Te pongo un ejemplo: alguien tiene un terreno donde se puede construir, pero no tiene la plata ni sabe hacer una obra.",
+       ""
+      ],
+      [
+       "0:10",
+       "E",
+       "Bueno, que lo venda.",
+       ""
+      ],
+      [
+       "0:12",
+       "V",
+       "Puede. Pero hay gente que tiene la plata y gente que sabe construir. El problema es cómo darles seguridad a todos.",
+       "En pantalla: EL PROBLEMA"
+      ],
+      [
+       "0:19",
+       "E",
+       "Que firmen un papel y listo.",
+       ""
+      ],
+      [
+       "0:21",
+       "V",
+       "Justamente, ese papel puede ser un fideicomiso: un contrato por el cual una persona aporta bienes con una finalidad determinada, y le encarga el objetivo y esos bienes a un fiduciario.",
+       "A validar · En pantalla: LA SOLUCIÓN"
+      ],
+      [
+       "0:31",
+       "E",
+       "Ah, entonces es para esconder cosas.",
+       ""
+      ],
+      [
+       "0:33",
+       "V",
+       "Absolutamente no. Queda escrito para qué es: en este caso, hacer un edificio. Y el fiduciario es el obligado a cuidar esos bienes y a que se cumpla.",
+       "A validar"
+      ],
+      [
+       "0:42",
+       "E",
+       "¿Y al final quién se queda con qué?",
+       ""
+      ],
+      [
+       "0:44",
+       "V",
+       "Los que aportaron, los fiduciantes. Cuando el edificio está terminado, lo que deja se reparte entre ellos como beneficiarios, según lo acordado.",
+       "A validar"
+      ],
+      [
+       "0:52",
+       "V",
+       "Es un mecanismo para hacer negocios con seguridad jurídica para todas las partes. Primero vemos el proyecto y después qué herramienta usar.",
+       ""
+      ]
+     ],
+     "cierre": "Si tenés un terreno y un proyecto con otros, comentá CONSULTA o mandanos un mensaje.",
+     "hooks": [],
+     "cierres": [],
+     "hookIdx": 0
+    }
+   ],
+   "recomendacion": "grabar A (POV, como el R39), con el trial de la mesa con objetos. B (la pizarra) si se consigue la pizarra del R51, en la misma escenografía; C (el escéptico) no va la misma semana que R48 ni R53."
   },
   {
    "r": "R53",
