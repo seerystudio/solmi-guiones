@@ -1197,92 +1197,184 @@ window.GUIONES.tanda = {
   {
    "r": "R46",
    "tipo": "El duelo",
-   "titulo": "Juicio o acuerdo: dos comerciantes, dos visiones",
+   "titulo": "Fui a juicio / Hice un acuerdo",
    "meta": "Duración ≈35 s",
    "ej": "Dd_sHWmRJ9b",
    "ejde": "El duelo · @rodrigobecerra__",
-   "nota": "Estructura: el problema en las dos primeras frases (0:00–0:05) → la misma situación vista desde los dos lados, una frase cada uno (0:06–0:23) → la solución en boca del que acordó (0:24–0:29) → pedido. Plano fijo, los dos sentados uno al lado del otro mirando a cámara, cada uno con su cartel arriba en placa. Cada uno habla solo en su frase; el otro queda quieto. Sin música encima de las voces, cortes secos. El cierre lo dice Víctor a cámara, en un plano corto aparte (es su frase, de 2C y 2D). ⚠️ Hacen falta dos personas para los comerciantes (Emanuel y alguien de confianza, o dos del estudio): es lo único actuado del mes y va porque es el formato de la referencia; Víctor no hace de comerciante. ⚠️ Nadie dice cuánto tarda un juicio ni cuánto cuesta: «todavía estoy esperando una fecha» alcanza.",
+   "nota": "Estructura: el problema en las dos primeras frases (0:00–0:05) → la misma situación vista desde los dos lados, una frase cada uno (0:06–0:22) → la solución en boca del que acordó (0:23–0:27) → pedido. Plano fijo, los dos sentados uno al lado del otro mirando a cámara, con su cartel arriba en placa grande: FUI A JUICIO a la izquierda, HICE UN ACUERDO a la derecha. Cada uno habla solo en su frase; el otro queda quieto. Cortes secos. El cierre lo dice Víctor a cámara, en un plano corto aparte (es su frase, de 2C y 2D). ⚠️ Hacen falta dos personas (Víctor no hace de dueño de negocio). Nadie dice cuánto tarda un juicio ni cuánto cuesta.",
    "lineas": [
     [
      "0:00",
      "X",
-     "Yo con mi proveedor terminé en juicio.",
-     "En pantalla: carteles arriba: JUICIO · ACUERDO",
-     "Comerciante JUICIO"
+     "Con mi proveedor terminamos en juicio.",
+     "En pantalla: carteles arriba: FUI A JUICIO · HICE UN ACUERDO",
+     "Fui a juicio"
     ],
     [
      "0:02",
      "X",
-     "Yo también tuve un problema con el mío. Nos sentamos y lo arreglamos.",
+     "Yo también tuve un problema con el mío. Nos sentamos a hablar.",
      "",
-     "Comerciante ACUERDO"
+     "Hice un acuerdo"
     ],
     [
      "0:06",
      "X",
-     "Yo todavía estoy esperando que me den una fecha.",
+     "Yo todavía estoy esperando una fecha.",
      "",
-     "Comerciante JUICIO"
+     "Fui a juicio"
     ],
     [
      "0:09",
      "X",
-     "Yo lo cerré en una reunión y me olvidé del tema.",
+     "Yo lo cerré en una reunión.",
      "",
-     "Comerciante ACUERDO"
+     "Hice un acuerdo"
     ],
     [
-     "0:12",
+     "0:11",
      "X",
-     "Yo perdí al mejor proveedor que tenía.",
+     "Perdí al mejor proveedor que tenía.",
      "",
-     "Comerciante JUICIO"
+     "Fui a juicio"
     ],
     [
-     "0:15",
+     "0:14",
      "X",
      "Yo le sigo comprando.",
      "",
-     "Comerciante ACUERDO"
+     "Hice un acuerdo"
     ],
     [
-     "0:17",
+     "0:16",
      "X",
-     "Yo cada vez que suena el teléfono pienso que es por la causa.",
+     "Cada vez que suena el teléfono, pienso que es por la causa.",
      "",
-     "Comerciante JUICIO"
+     "Fui a juicio"
     ],
     [
-     "0:21",
+     "0:20",
      "X",
      "Yo estoy pensando en mi negocio.",
      "",
-     "Comerciante ACUERDO"
+     "Hice un acuerdo"
     ],
     [
-     "0:24",
+     "0:23",
      "X",
      "¿Y vos cómo hiciste?",
      "",
-     "Comerciante JUICIO"
+     "Fui a juicio"
     ],
     [
-     "0:26",
+     "0:25",
      "X",
-     "Fui a un estudio que primero busca el acuerdo, antes que el juicio.",
+     "Fuimos a un estudio que primero busca el acuerdo.",
      "",
-     "Comerciante ACUERDO"
+     "Hice un acuerdo"
     ]
    ],
    "cierre": "Si estás pensando ir a un abogado y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
    "hooks": [
-    "«Yo con mi proveedor terminé en juicio.» / «Yo también tuve un problema con el mío. Nos sentamos y lo arreglamos.»",
-    "«Yo le mandé una carta documento.» / «Yo lo llamé y nos juntamos a tomar un café.»",
-    "«A mí me dijeron: andá a juicio que ganás.» / «A mí me dijeron: primero sentate.»"
+    "«Con mi proveedor terminamos en juicio.» / «Yo también tuve un problema con el mío. Nos sentamos a hablar.»",
+    "«Yo le mandé una carta documento.» / «Yo lo llamé y nos juntamos a tomar un café.»"
    ],
    "cierres": [
     "Si estás pensando ir a un abogado y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
     "Si tenés un problema con un proveedor y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje."
+   ],
+   "hookIdx": 0,
+   "versiones": [],
+   "recomendacion": ""
+  },
+  {
+   "r": "R56",
+   "tipo": "El duelo",
+   "titulo": "Con contrato / De palabra",
+   "meta": "Duración ≈35 s",
+   "ej": "Dd_sHWmRJ9b",
+   "ejde": "El duelo · @rodrigobecerra__",
+   "nota": "Estructura: el problema en las dos primeras frases (0:00–0:06) → la misma situación vista desde los dos lados (0:07–0:25) → la solución en boca del que firmó (0:26–0:30) → pedido. Igual que el R46: plano fijo, los dos sentados uno al lado del otro, con su cartel arriba en placa grande: CON CONTRATO a la izquierda, DE PALABRA a la derecha. Mejor grabado en el campo (una tranquera o un alambrado de fondo), con ropa de campo. El cierre, Víctor a cámara en el campo, como el R37. ⚠️ Hacen falta dos personas. No nombrar la ley ni plazos de arriendo. No va la misma semana que el R46.",
+   "lineas": [
+    [
+     "0:00",
+     "X",
+     "Yo el campo se lo di a un vecino, de palabra.",
+     "En pantalla: carteles arriba: CON CONTRATO · DE PALABRA",
+     "De palabra"
+    ],
+    [
+     "0:03",
+     "X",
+     "Yo también se lo di a un vecino. Firmamos un contrato.",
+     "",
+     "Con contrato"
+    ],
+    [
+     "0:07",
+     "X",
+     "Él se acuerda de un precio y yo de otro.",
+     "",
+     "De palabra"
+    ],
+    [
+     "0:10",
+     "X",
+     "Yo el precio lo tengo escrito.",
+     "",
+     "Con contrato"
+    ],
+    [
+     "0:13",
+     "X",
+     "Terminó la cosecha y todavía no me devolvió el campo.",
+     "",
+     "De palabra"
+    ],
+    [
+     "0:17",
+     "X",
+     "Yo sé qué día me lo tiene que devolver.",
+     "",
+     "Con contrato"
+    ],
+    [
+     "0:20",
+     "X",
+     "Si no me paga, no tengo cómo demostrar qué arreglamos.",
+     "",
+     "De palabra"
+    ],
+    [
+     "0:24",
+     "X",
+     "Yo tengo el papel.",
+     "",
+     "Con contrato"
+    ],
+    [
+     "0:26",
+     "X",
+     "¿Y quién te lo armó?",
+     "",
+     "De palabra"
+    ],
+    [
+     "0:28",
+     "X",
+     "Un estudio de abogados, antes de que entrara al campo.",
+     "",
+     "Con contrato"
+    ]
+   ],
+   "cierre": "Si vas a dar tu campo en arriendo, comentá CONSULTA o mandanos un mensaje.",
+   "hooks": [
+    "«Yo el campo se lo di a un vecino, de palabra.» / «Yo también se lo di a un vecino. Firmamos un contrato.»",
+    "«Yo con mi vecino nos conocemos de toda la vida.» / «Yo también. Por eso firmamos.»"
+   ],
+   "cierres": [
+    "Si vas a dar tu campo en arriendo, comentá CONSULTA o mandanos un mensaje.",
+    "Si tenés el campo arrendado de palabra, comentá CONSULTA o mandanos un mensaje."
    ],
    "hookIdx": 0,
    "versiones": [],
@@ -11197,9 +11289,10 @@ window.GUIONES.tanda = {
 /* La jornada: los 7 que se graban (2026-10-19, siete formatos distintos), en orden de escenografía (podcast → escritorio → de pie → teleprompter → oficina).
    Elegidos el 18/10/2026 entre R9–R20. El resto queda guionado para más adelante. */
 window.GUIONES.jornada = {
-  orden: ["R47", "R52", "R46", "R55", "R53", "R48", "R54", "R51", "R50", "R43", "R44", "R45", "R37", "R38", "R39", "R40", "R41", "R42", "R33", "R34", "R35", "R36", "R26", "R9", "R25", "R31", "R23", "R28", "R30", "R29", "R24", "R27", "R22"],
+  orden: ["R47", "R52", "R46", "R55", "R53", "R56", "R48", "R54", "R51", "R50", "R43", "R44", "R45", "R37", "R38", "R39", "R40", "R41", "R42", "R33", "R34", "R35", "R36", "R26", "R9", "R25", "R31", "R23", "R28", "R30", "R29", "R24", "R27", "R22"],
   porque: {
-    R46: "Corregido (11-12). El duelo, como la referencia (@rodrigobecerra__, 16.583 ♥): dos comerciantes sentados uno al lado del otro, carteles JUICIO y ACUERDO, cada uno dice en primera persona cómo le fue en la misma situación. Hacen falta dos personas; Víctor cierra a cámara.",
+    R46: "Corregido (11-12). El duelo, como la referencia (@rodrigobecerra__, 16.583 ♥): dos dueños de negocio sentados uno al lado del otro, carteles FUI A JUICIO y HICE UN ACUERDO, cada uno dice cómo le fue con el mismo problema. Hacen falta dos personas; Víctor cierra a cámara.",
+    R56: "Nuevo (11-12). El duelo en el campo: carteles CON CONTRATO y DE PALABRA, dos dueños que le arrendaron el campo a un vecino. El tema del R39, que arrancó solo. Hacen falta dos personas; no va la misma semana que R46.",
     R47: "Ajustado a las fiestas (11-12): sale antes del 24. El giro (@josecano.abogado): «en estas fiestas se junta toda la familia… hablá con ellos». Sigue al 1019, el que más chats trajo en la pauta. Validar con Víctor.",
     R52: "Nuevo (11-12). ¿Qué es un fideicomiso? Con un terreno y un edificio: toda la información del reel de Jorge Cervantes, en POV como el R39. Trial B: la mesa con objetos (pasto, billetes, casco, caja, edificio de bloques), mismo texto. Validar con Víctor.",
     R53: "Nuevo (11-12). El escéptico: «la casa sigue a nombre de mi papá, si total vivimos ahí». No va la misma semana que R48. Validar con Víctor.",
