@@ -997,7 +997,7 @@ window.GUIONES.tanda = {
    "meta": "Duración ≈45 s",
    "ej": "DgdaAxtH3A8",
    "ejde": "El escéptico · @ferloymx",
-   "nota": "Estructura: problema planteado como excusa (0:00–0:09) → explicación del problema (0:10–0:27) → solución (0:28) → explicación (0:35) → pedido. Víctor sentado al escritorio, relajado; Emanuel en off con la mano del micrófono en cuadro, como el R48. Las objeciones de Emanuel van en placa arriba. Tono de charla, nunca de reto. ⚠️ No nombrar plazos, costos ni «sucesión» en el gancho (la palabra que usa Alicia es «quedó a medias»). ⚠️ BRIEF §10: es la sucesión ordenada, antes del conflicto; si ya hay pelea entre hermanos, es de Sergio Rosa.",
+   "nota": "Estructura: problema planteado como excusa (0:00–0:09) → explicación del problema (0:10–0:27) → solución (0:28) → explicación (0:35) → pedido. Víctor sentado al escritorio, relajado; Emanuel en off con la mano del micrófono en cuadro, como el R48. Las objeciones de Emanuel van en placa arriba. Tono de charla, nunca de reto. ⚠️ No nombrar plazos, costos ni «sucesión» en el gancho (la palabra que usa Alicia es «quedó a medias»).",
    "lineas": [
     [
      "0:00",
@@ -1071,7 +1071,7 @@ window.GUIONES.tanda = {
    "meta": "Duración ≈50 s",
    "ej": "DbjC1NNFXOZ",
    "ejde": "El relato · @estudio_lopezzampini",
-   "nota": "Estructura: problema contado como historia (0:00–0:14) → explicación del problema (0:15–0:27) → solución (0:28) → explicación (0:38) → pedido. B-roll de campo a pantalla completa en el off (tranquera, alambrado, una foto vieja en blanco y negro de un hombre en el campo, la cosecha, una carpeta de papeles); Víctor a cámara en el campo desde 0:28, como el R37. Se graba en la misma salida que el b-roll de campo. ⚠️ No decir que «se pierde el campo» ni nombrar plazos o impuestos. ⚠️ BRIEF §10: sucesión ordenada, sin pelea.",
+   "nota": "Estructura: problema contado como historia (0:00–0:14) → explicación del problema (0:15–0:27) → solución (0:28) → explicación (0:38) → pedido. B-roll de campo a pantalla completa en el off (tranquera, alambrado, una foto vieja en blanco y negro de un hombre en el campo, la cosecha, una carpeta de papeles); Víctor a cámara en el campo desde 0:28, como el R37. Se graba en la misma salida que el b-roll de campo. ⚠️ No decir que «se pierde el campo» ni nombrar plazos o impuestos.",
    "lineas": [
     [
      "0:00",
