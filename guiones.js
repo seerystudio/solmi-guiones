@@ -1020,7 +1020,7 @@ window.GUIONES.tanda = {
     [
      "0:10",
      "V",
-     "No pasa nada hasta que alguno de los hermanos la quiere vender, o precisa su parte, o la quieren alquilar. Ahí descubren que no se puede hacer nada sin terminar lo que quedó pendiente.",
+     "No pasa nada hasta el día que uno de los hermanos precisa su parte. Ahí descubren que no se puede hacer nada sin terminar lo que quedó pendiente.",
      "A validar · En pantalla: EL PROBLEMA"
     ],
     [
@@ -1094,7 +1094,7 @@ window.GUIONES.tanda = {
     [
      "0:15",
      "V",
-     "El día que hay que arrendarlo, pedir un crédito o vender una parte, hace falta la firma de todos los que heredaron. De dos generaciones. Algunos ya ni viven en la zona.",
+     "Hasta el día que hay que firmar un arriendo. Y para eso hace falta la firma de todos los que heredaron. De dos generaciones. Algunos ya ni viven en la zona.",
      "En off · A validar · En pantalla: EL PROBLEMA"
     ],
     [
@@ -1106,7 +1106,7 @@ window.GUIONES.tanda = {
     [
      "0:28",
      "V",
-     "En el estudio lo que sugerimos primero es sentarse en familia y ver qué quedó pendiente. Después, cómo sigue: quién lo trabaja, cómo se decide y cómo se reparte.",
+     "En el estudio lo que sugerimos primero es sentarse en familia y ver qué quedó pendiente. Y después, dejar por escrito cómo sigue el campo.",
      "A cámara · A validar · En pantalla: LA SOLUCIÓN"
     ],
     [
@@ -1174,7 +1174,7 @@ window.GUIONES.tanda = {
     [
      "0:27",
      "V",
-     "Simple: un presupuesto aceptado por escrito antes de empezar. Qué se hace, a qué precio, cuándo se paga y qué pasa si algo cambia.",
+     "Simple: un presupuesto aceptado por escrito antes de empezar. Y que diga qué pasa si algo cambia.",
      "A cámara · A validar · En pantalla: LA SOLUCIÓN"
     ],
     [
@@ -1196,83 +1196,93 @@ window.GUIONES.tanda = {
   },
   {
    "r": "R46",
-   "tipo": "Pantalla dividida",
-   "titulo": "Juicio o acuerdo: el mismo problema, dos caminos",
-   "meta": "Duración ≈45 s",
+   "tipo": "El duelo",
+   "titulo": "Juicio o acuerdo: dos comerciantes, dos visiones",
+   "meta": "Duración ≈35 s",
    "ej": "Dd_sHWmRJ9b",
-   "ejde": "La mecánica del duelo · @rodrigobecerra__",
-   "nota": "Estructura: problema (0:00–0:07) → explicación del problema, en paralelo (0:08–0:30) → solución (0:31) → explicación (0:34–0:43) → pedido. La voz en off se graba en el estudio, frase por frase; el b-roll es de manos y objetos (nadie reconocible), y se monta con la grilla, la viñeta y el grano de los motion del estudio. Cada mitad se ilumina cuando le toca y la otra baja. «La minoría» es la palabra de Víctor (1C): no la cambia por «la mayoría se arregla» ni pone porcentajes.",
+   "ejde": "El duelo · @rodrigobecerra__",
+   "nota": "Estructura: el problema en las dos primeras frases (0:00–0:05) → la misma situación vista desde los dos lados, una frase cada uno (0:06–0:23) → la solución en boca del que acordó (0:24–0:29) → pedido. Plano fijo, los dos sentados uno al lado del otro mirando a cámara, cada uno con su cartel arriba en placa. Cada uno habla solo en su frase; el otro queda quieto. Sin música encima de las voces, cortes secos. El cierre lo dice Víctor a cámara, en un plano corto aparte (es su frase, de 2C y 2D). ⚠️ Hacen falta dos personas para los comerciantes (Emanuel y alguien de confianza, o dos del estudio): es lo único actuado del mes y va porque es el formato de la referencia; Víctor no hace de comerciante. ⚠️ Nadie dice cuánto tarda un juicio ni cuánto cuesta: «todavía estoy esperando una fecha» alcanza.",
    "lineas": [
     [
      "0:00",
-     "V",
-     "El mismo problema con un proveedor. Dos comerciantes. Dos caminos.",
-     "En pantalla: pantalla dividida: JUICIO · ACUERDO"
+     "X",
+     "Yo con mi proveedor terminé en juicio.",
+     "En pantalla: carteles arriba: JUICIO · ACUERDO",
+     "Comerciante JUICIO"
     ],
     [
-     "0:04",
-     "V",
-     "Uno fue a juicio. El otro se sentó a acordar.",
-     "En pantalla: izquierda: carpetas apiladas · derecha: una mesa con dos cafés"
+     "0:02",
+     "X",
+     "Yo también tuve un problema con el mío. Nos sentamos y lo arreglamos.",
+     "",
+     "Comerciante ACUERDO"
     ],
     [
-     "0:08",
-     "V",
-     "El primero todavía no sabe cuándo termina. El segundo lo cerró, y le sigue comprando.",
-     "En pantalla: izquierda: un reloj de pared · derecha: la persiana del local que sube"
+     "0:06",
+     "X",
+     "Yo todavía estoy esperando que me den una fecha.",
+     "",
+     "Comerciante JUICIO"
     ],
     [
-     "0:14",
-     "V",
-     "Uno suma abogados y gastos. El otro no dejó de trabajar ni un día.",
-     "En pantalla: izquierda: la pila de carpetas crece · derecha: el mostrador atendiendo"
+     "0:09",
+     "X",
+     "Yo lo cerré en una reunión y me olvidé del tema.",
+     "",
+     "Comerciante ACUERDO"
     ],
     [
-     "0:20",
-     "V",
-     "Uno perdió al mejor proveedor que tenía. El otro lo sigue teniendo.",
-     "En pantalla: izquierda: un camión que se va · derecha: un apretón de manos"
+     "0:12",
+     "X",
+     "Yo perdí al mejor proveedor que tenía.",
+     "",
+     "Comerciante JUICIO"
     ],
     [
-     "0:25",
-     "V",
-     "Uno no duerme cada vez que lo llaman por la causa. El otro está concentrado en su negocio.",
-     "En pantalla: izquierda: un celular que suena de noche · derecha: el local abierto"
+     "0:15",
+     "X",
+     "Yo le sigo comprando.",
+     "",
+     "Comerciante ACUERDO"
     ],
     [
-     "0:31",
-     "V",
-     "La diferencia no fue la suerte. Fue sentarse a tiempo.",
-     "En pantalla: Víctor a cámara, en el estudio"
+     "0:17",
+     "X",
+     "Yo cada vez que suena el teléfono pienso que es por la causa.",
+     "",
+     "Comerciante JUICIO"
     ],
     [
-     "0:34",
-     "V",
-     "En realidad, la minoría de los conflictos de un comercio termina en juicio. Un acuerdo es más rápido, menos costoso, y permite que todos salgan ganando.",
-     "De su respuesta del 1c y el 2d"
+     "0:21",
+     "X",
+     "Yo estoy pensando en mi negocio.",
+     "",
+     "Comerciante ACUERDO"
     ],
     [
-     "0:41",
-     "V",
-     "No siempre se puede. Pero siempre vale la pena intentarlo antes.",
-     ""
+     "0:24",
+     "X",
+     "¿Y vos cómo hiciste?",
+     "",
+     "Comerciante JUICIO"
+    ],
+    [
+     "0:26",
+     "X",
+     "Fui a un estudio que primero busca el acuerdo, antes que el juicio.",
+     "",
+     "Comerciante ACUERDO"
     ]
    ],
-   "cierre": "Si tenés un problema con un proveedor, un cliente o un socio y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
+   "cierre": "Si estás pensando ir a un abogado y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
    "hooks": [
-    "El mismo problema con un proveedor. Dos comerciantes. Dos caminos.",
-    "Uno fue a juicio. El otro se sentó a acordar. Mirá cómo terminó cada uno.",
-    "Juicio o acuerdo: el mismo problema, contado de los dos lados.",
-    "Uno todavía está esperando. El otro ya se olvidó del tema.",
-    "Uno le mandó una carta documento. El otro lo llamó y se juntaron a tomar un café.",
-    "A uno le dijeron «andá a juicio que ganás». Al otro, «primero sentate».",
-    "Dos comerciantes, el mismo proveedor que no cumplió. Lo que cambió fue una decisión.",
-    "¿De qué lado estás vos?"
+    "«Yo con mi proveedor terminé en juicio.» / «Yo también tuve un problema con el mío. Nos sentamos y lo arreglamos.»",
+    "«Yo le mandé una carta documento.» / «Yo lo llamé y nos juntamos a tomar un café.»",
+    "«A mí me dijeron: andá a juicio que ganás.» / «A mí me dijeron: primero sentate.»"
    ],
    "cierres": [
-    "Si tenés un problema con un proveedor, un cliente o un socio y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
     "Si estás pensando ir a un abogado y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje.",
-    "Si estás del lado del de la izquierda y querés pasarte al de la derecha, comentá CONSULTA o mandanos un mensaje."
+    "Si tenés un problema con un proveedor y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje."
    ],
    "hookIdx": 0,
    "versiones": [],
@@ -1332,7 +1342,7 @@ window.GUIONES.tanda = {
     [
      "0:27",
      "V",
-     "Para nada. Que quede claro qué pone cada uno, quién decide qué, y qué pasa si uno se quiere ir.",
+     "Para nada. Alcanza con que quede escrito lo más importante: qué pasa el día que uno se quiere ir.",
      "A validar · En pantalla: LA SOLUCIÓN"
     ],
     [
@@ -1369,75 +1379,6 @@ window.GUIONES.tanda = {
     "Si tenés un socio y no tienen nada firmado, comentá SOCIO o mandanos un mensaje.",
     "Si estás por abrir un negocio con un amigo, comentá SOCIO o mandanos un mensaje antes de arrancar.",
     "Si con tu socio nunca hablaron qué pasa si uno se quiere ir, comentá SOCIO o mandanos un mensaje."
-   ],
-   "hookIdx": 0,
-   "versiones": [],
-   "recomendacion": ""
-  },
-  {
-   "r": "R49",
-   "tipo": "Presentación humana",
-   "titulo": "Soy Víctor. Y sí, soy abogado",
-   "meta": "Duración ≈40 s",
-   "ej": "DIRidZVxRVj",
-   "ejde": "Presentación humana · @abogadocecilio",
-   "nota": "Estructura: quién es (0:00–0:11) → lo humano (0:12) → cómo trabaja y por qué (0:17–0:33) → pedido. Como el ejemplo: arranca sentado en el escritorio y en la segunda frase ya está caminando por San Pedro con un café, cambia de lugar en cada frase (la plaza, una vereda, la puerta del estudio, adentro con el equipo). Palabras grandes en pantalla, en blanco y Montserrat 800, una o dos por frase. Saco sin corbata. Tono de charla.",
-   "lineas": [
-    [
-     "0:00",
-     "V",
-     "Soy Víctor Solmi. Y sí, soy abogado.",
-     "En pantalla: VÍCTOR SOLMI · Abogado"
-    ],
-    [
-     "0:03",
-     "V",
-     "Pero antes que abogado, me dediqué muchos años a la actividad privada.» (de su fijado «Quién soy",
-     "De su fijado «quién soy»"
-    ],
-    [
-     "0:08",
-     "V",
-     "Conozco desde adentro las dificultades que vive el que tiene un negocio.» (fijado «Quién soy",
-     ""
-    ],
-    [
-     "0:12",
-     "V",
-     "[Lo que hace fuera del estudio: el campo, un deporte, la familia, el café de la mañana en San Pedro].",
-     "A confirmar · En pantalla: caminando por San Pedro"
-    ],
-    [
-     "0:17",
-     "V",
-     "Me gusta resolver los conflictos de la forma más rápida, sana y sin daños colaterales posible.",
-     "De su nota en perfil y fortuna · En pantalla: SIN DAÑOS COLATERALES"
-    ],
-    [
-     "0:23",
-     "V",
-     "Por eso en el estudio buscamos acuerdos antes que un juicio: porque un comercio tiene que seguir funcionando.",
-     ""
-    ],
-    [
-     "0:29",
-     "V",
-     "Y lo hacemos en equipo. Es imposible que uno sea especialista en todo.",
-     "En pantalla: el equipo en la oficina"
-    ]
-   ],
-   "cierre": "Si tenés un comercio o una empresa y querés hablar con alguien que también estuvo de ese lado, comentá CONSULTA o mandanos un mensaje.",
-   "hooks": [
-    "Soy Víctor Solmi. Y sí, soy abogado.",
-    "Abogado, sí. Pero antes, empresario.",
-    "Lo que no sabés de quién te atiende en Solmi & Asociados.",
-    "Un abogado que también estuvo del otro lado del mostrador.",
-    "Si vas a contarle tu problema a alguien, primero conocelo.",
-    "Soy abogado y lo que más me gusta no es ir a juicio."
-   ],
-   "cierres": [
-    "Si tenés un comercio o una empresa y querés hablar con alguien que también estuvo de ese lado, comentá CONSULTA o mandanos un mensaje.",
-    "Si estás pensando ir a un abogado y no querés ir a juicio, comentá CONSULTA o mandanos un mensaje."
    ],
    "hookIdx": 0,
    "versiones": [],
@@ -1485,7 +1426,7 @@ window.GUIONES.tanda = {
     [
      "0:30",
      "V",
-     "Pasar la empresa a un hijo no es un apretón de manos. Es dejar escrito quién decide, qué le toca a cada uno y qué pasa después.",
+     "Pasar la empresa a un hijo no es un apretón de manos. Es dejar escrito cómo sigue, pensando en todos los hijos.",
      "A validar · En pantalla: Víctor a cámara, en el estudio"
     ],
     [
@@ -1563,7 +1504,7 @@ window.GUIONES.tanda = {
     [
      "0:26",
      "V",
-     "Quién lo trabaja, cómo se reparte lo que deja, y qué pasa si uno quiere salir.",
+     "Y dejar escrito qué pasa el día que uno de los hermanos quiere salir.",
      "A validar · En pantalla: una línea de cada hermano al campo"
     ],
     [
